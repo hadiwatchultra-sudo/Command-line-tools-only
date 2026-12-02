@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "flockbay.localProject.v1",
+  "template": {
+    "id": "open-world-driving",
+    "name": "Open-World Driving"
+  },
+  "worldKind": "3d"
+}

@@ -1,0 +1,20 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.6
+reloadable = false
+
+[libraries]
+windows.debug.x86_64   = "bin/x86_64-pc-windows-msvc/flockbay_webview.dll"
+windows.release.x86_64 = "bin/x86_64-pc-windows-msvc/flockbay_webview.dll"
+macos.debug.arm64      = "bin/aarch64-apple-darwin/libflockbay_webview.dylib"
+macos.release.arm64    = "bin/aarch64-apple-darwin/libflockbay_webview.dylib"
+linux.debug.x86_64     = "bin/x86_64-unknown-linux-gnu/libflockbay_webview.so"
+linux.release.x86_64   = "bin/x86_64-unknown-linux-gnu/libflockbay_webview.so"
+
+[dependencies]
+windows.debug.x86_64 = { "bin/x86_64-pc-windows-msvc/flockbay_webview.dll" : "" }
+windows.release.x86_64 = { "bin/x86_64-pc-windows-msvc/flockbay_webview.dll" : "" }
+macos.debug.arm64 = { "bin/aarch64-apple-darwin/libflockbay_webview.dylib" : "" }
+macos.release.arm64 = { "bin/aarch64-apple-darwin/libflockbay_webview.dylib" : "" }
+linux.debug.x86_64 = { "bin/x86_64-unknown-linux-gnu/libflockbay_webview.so" : "" }
+linux.release.x86_64 = { "bin/x86_64-unknown-linux-gnu/libflockbay_webview.so" : "" }

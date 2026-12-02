@@ -1,0 +1,3071 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/arcade_car.gd" id="1_3w4pt"]
+[ext_resource type="PackedScene" path="res://addons/flockbay_rooms/Groupe_2(Ghoori3d.ir).glb" id="2_atamb"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3w4pt"]
+friction = 0.24
+bounce = 0.02
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_atamb"]
+size = Vector3(1.9, 0.82, 4.25)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_r0e0p"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_imr25"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8k5kb"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xwjyq"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_52eet"]
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6achd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_i654s"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3lyn5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ahy3m"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_yl75a"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xdjyr"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sedt7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jx4td"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_v0g2i"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dqkq0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_67ghi"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_rx8ha"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mql8r"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xgny8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7gehb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4dcpn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ulhb5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vmsv1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7or81"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ivxwh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_yxhuq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7fijc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_438an"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_r1bip"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oevtd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dwr6y"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_akjoe"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3h7m4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_wut1p"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hx74o"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vjo4k"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2c6ga"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pr0pq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5jpa4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_f03fc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_k5o7k"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_45alo"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nbl3a"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dvbug"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oehrj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1sh22"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2feva"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3xvrl"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vh3y5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xs5vm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ml8cv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_d2v20"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hg4sm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fq8rb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_y6afh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ccj40"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sk01k"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sw1lk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sm07o"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hhmlk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_17cqi"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_38euo"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ojjna"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_8vwqh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_15th7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4g34j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ddf1v"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_yc263"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dun87"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nxo12"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ud8a7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ssqfw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pp43j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_82w58"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7pskc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1lx6l"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_b225g"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6djsj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cuwth"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qkyog"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0ng5i"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jjqbb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_g42d7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kgd5u"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vsxvc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_djt3v"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qpm5b"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_eu7g4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o7gem"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vimiu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_66wc8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_21dy1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xsscd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7py7q"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_375jt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xbdv8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dx0jr"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6wjcq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qa7es"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o2gd3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_orvxp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_d1v5e"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pnfoj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_8uaph"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gofai"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_70bai"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mmbd2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_x8du5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mt4la"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_j0w5j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_snxq5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nbvon"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_etyei"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_auhec"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_p6dde"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7jagg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7m825"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mpwfa"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vi3pv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5rx7w"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_8hpjh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_17ahf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qni0l"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xixbe"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5cm4i"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mvfbm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1jell"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_wtsfg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_u0mms"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2cs1n"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_8sw56"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qwnon"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6ratp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_c7o8q"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o5bmw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tqcm3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mmkjb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_e2w6f"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tfkve"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1x0t6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_w1qmh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3pw0t"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fro0j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jmmyy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kph78"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_abia2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mlrpv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mfm01"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qlba0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ymiry"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_q7sgw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1w7fq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cegmj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_x7vi3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_i8et1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kyy8r"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4anvx"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hkpqn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_63jub"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0vqi4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_m1gur"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_f4een"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_eapi2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_et4at"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_251pu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_auu0f"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3f7ot"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ek6qo"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uw260"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_03p6o"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6ns3w"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mq2p7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_axpyk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_owps2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_rahql"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1ydhi"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_p35i2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_w0gfm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_x4uxk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3mvit"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_d5xks"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jdqk6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uwymg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_j3qeu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5qe26"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fny1q"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5nnpe"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kp6aj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_u1pdc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5chfh"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5p4a7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gbwxy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0opud"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_y8j4q"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cntcj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3e0s3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_f3ggd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_c3ent"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tsax4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_lbrk2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_bewf0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_31ehm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1cpx8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_elauw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_a1hn4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_x3qab"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cx532"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_g3pt6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_k61do"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_35xoe"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_86run"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oikqy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0vomv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_62b7f"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gpoif"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6pwav"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2qesq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gdu63"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fqes6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5fq4b"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_p76ar"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_umogt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tlfr0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nkau8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_52b84"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dbur7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_d3gqg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_efatb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6ra4r"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vrwqc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_y4r5o"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mqvqc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_penxd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3vnnc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o5rtj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xh3pc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_upas4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_as1xx"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1qioa"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_bitm3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jw8ds"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uywy5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_t4tax"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ksosi"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_w7um1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ju6dx"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1u1ob"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pt6vt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hldsw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_m2mpb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_b3rvg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_le2cr"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_j2goc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nj5wr"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o8huf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ecmmk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_j4ewa"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uik2r"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oyiua"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vpvxi"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qq73p"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_c4viq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_bmii3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jpr37"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_77355"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_rigwg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4qaao"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3gaxa"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_li2us"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5b2th"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hxeab"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qdsxo"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kfnoc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_r1flf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_klswy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ns5cs"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_66bgt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ijrps"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qsvsc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4nsvd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_v74ph"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4gsxm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4fsir"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ci3l5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_v0pjp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7w6sv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0sna0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_0koyt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hrk85"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2i3di"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_37mky"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jemus"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_43ajn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6hbvu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sfw2v"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o4rfc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_75puw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_11s4t"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nclfd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qohp4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_s0grs"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sw6ux"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_efng2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jnqtm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_e3kkd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_23285"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uipn6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_yrrfx"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pmv0j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_31qxk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pkotx"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qkapn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_euvjg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7u58e"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_m6x5s"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_15kad"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_m6mlg"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2nfs0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_013nc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nocsp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1foau"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ghhy3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_m4kn3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_iv0l1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dwjl7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4ndju"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ettst"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_psqhy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_e0tih"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_iiv5i"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_63y3o"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_eo2wt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_qsrsn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_l4ijf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nan3f"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mvwd2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_q22bb"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1sff1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_w2cvj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4l5le"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_wsy5u"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_t0i2x"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_pupm4"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_nidgq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cdei6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1v5m2"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mfs0s"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_o2nh0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_5uyhv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_h21i3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_lcqyn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tq883"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ljhlw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_atdmj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_u16ai"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_05nbw"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3ke4g"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7ncas"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_c8fei"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7j1f8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_a6fde"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_cs7bd"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6y518"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_n7u48"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_u2oq1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_jamj3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sgglv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ih8u8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gd00h"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_320vp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ehqo8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_yhtf7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_aqly5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_mlx75"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gro76"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_ar6i6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_el4ux"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_2bmj5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_8w2b6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_idnhm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_gk76j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_q7d5e"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1ybdn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_a1g1j"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fdbmu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_58su3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_6hftj"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_r01bn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_45msy"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_3hchm"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_siwr1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_wi177"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_vlhs5"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_rgpwq"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_addto"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kqxx0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_s2kbk"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_l42u3"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_sg0c6"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_b8aw7"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_tw3bc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_v5jmp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hnjnv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_00wor"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_846mt"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_y0trn"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_suclf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kv7hl"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_7gmpu"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_xefs0"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_of2gc"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1eyj1"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_dhy7w"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oy8t8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_fp7gp"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_1ngea"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_4eexv"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_uiea8"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_t65ij"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_kke8s"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_aiv32"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_euhvf"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_oeejr"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_suj1d"]
+
+[sub_resource type="ImmediateMesh" id="ImmediateMesh_hhh3q"]
+
+[node name="ArcadeCar" type="RigidBody3D" unique_id=124434227]
+process_mode = 1
+transform = Transform3D(-0.95673984, 0.028825583, 0.28951326, 0.081443176, 0.9818322, 0.17138436, -0.2793132, 0.18754913, -0.9417056, -243.04544, 2190.7197, 303.17648)
+mass = 1150.0
+physics_material_override = SubResource("PhysicsMaterial_3w4pt")
+center_of_mass_mode = 1
+center_of_mass = Vector3(0, -0.28, 0)
+sleeping = true
+continuous_cd = true
+contact_monitor = true
+max_contacts_reported = 12
+linear_velocity = Vector3(0.022857834, -0.007411034, 0.06827547)
+linear_damp = 0.04
+angular_velocity = Vector3(-0.016656224, 0.0020395576, -0.005322935)
+angular_damp = 0.32
+script = ExtResource("1_3w4pt")
+
+[node name="Collision" type="CollisionShape3D" parent="." unique_id=1829846335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+shape = SubResource("BoxShape3D_atamb")
+
+[node name="VisualRoot" type="Node3D" parent="." unique_id=2082434545]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -1.5, 0)
+
+[node name="Peugeot206" parent="VisualRoot" unique_id=1521184540 instance=ExtResource("2_atamb")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Wheel_0" type="Node3D" parent="VisualRoot" unique_id=305479270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, -0.34771013, -1.38)
+
+[node name="RollPivot" type="Node3D" parent="VisualRoot/Wheel_0" unique_id=311903019]
+transform = Transform3D(1, 0, 0, 0, -0.1655812, -0.98619616, 0, 0.98619616, -0.1655812, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="VisualRoot/Wheel_0/RollPivot" unique_id=320445020]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_r0e0p")
+
+[node name="Wheel_1" type="Node3D" parent="VisualRoot" unique_id=669113145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, -0.49038452, -1.38)
+
+[node name="RollPivot" type="Node3D" parent="VisualRoot/Wheel_1" unique_id=1731587458]
+transform = Transform3D(1, 0, 0, 0, -0.1655812, -0.98619616, 0, 0.98619616, -0.1655812, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="VisualRoot/Wheel_1/RollPivot" unique_id=1850078462]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_imr25")
+
+[node name="Wheel_2" type="Node3D" parent="VisualRoot" unique_id=1441133870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, -0.49486166, 1.38)
+
+[node name="RollPivot" type="Node3D" parent="VisualRoot/Wheel_2" unique_id=1541594410]
+transform = Transform3D(1, 0, 0, 0, -0.1655812, -0.98619616, 0, 0.98619616, -0.1655812, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="VisualRoot/Wheel_2/RollPivot" unique_id=1476757212]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_8k5kb")
+
+[node name="Wheel_3" type="Node3D" parent="VisualRoot" unique_id=56225376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, -0.35718268, 1.38)
+
+[node name="RollPivot" type="Node3D" parent="VisualRoot/Wheel_3" unique_id=11153330]
+transform = Transform3D(1, 0, 0, 0, -0.1655812, -0.98619616, 0, 0.98619616, -0.1655812, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="VisualRoot/Wheel_3/RollPivot" unique_id=2124507868]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_xwjyq")
+
+[node name="ChasePivot" type="Node3D" parent="." unique_id=1331894750]
+transform = Transform3D(1, 0, 0, 0, 0.98722726, 0.15931821, 0, -0.15931821, 0.98722726, 0, 1.15, 0)
+
+[node name="SpringArm" type="SpringArm3D" parent="ChasePivot" unique_id=1398362037]
+spring_length = 7.6
+margin = 0.25
+
+[node name="ChaseCamera" type="Camera3D" parent="ChasePivot/SpringArm" unique_id=783969691]
+transform = Transform3D(1, 7.4505806e-08, 6.2286854e-06, -7.4505806e-08, 0.99999994, -1.193583e-05, -6.2584877e-06, 1.1906028e-05, 0.99999994, 3.0517578e-05, 0, 7.5999985)
+current = true
+fov = 82.0
+near = 0.08
+
+[node name="CockpitCamera" type="Camera3D" parent="." unique_id=430640004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98, -0.42)
+fov = 86.0
+
+[node name="SkidMarks" type="Node3D" parent="." unique_id=200623650]
+top_level = true
+
+[node name="_MeshInstance3D_17583" type="MeshInstance3D" parent="SkidMarks" unique_id=2135866269]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6achd")
+
+[node name="_MeshInstance3D_17584" type="MeshInstance3D" parent="SkidMarks" unique_id=1139356913]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_i654s")
+
+[node name="_MeshInstance3D_17585" type="MeshInstance3D" parent="SkidMarks" unique_id=498543231]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3lyn5")
+
+[node name="_MeshInstance3D_17586" type="MeshInstance3D" parent="SkidMarks" unique_id=2070810751]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ahy3m")
+
+[node name="_MeshInstance3D_17587" type="MeshInstance3D" parent="SkidMarks" unique_id=64958735]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_yl75a")
+
+[node name="_MeshInstance3D_17588" type="MeshInstance3D" parent="SkidMarks" unique_id=396143533]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xdjyr")
+
+[node name="_MeshInstance3D_17589" type="MeshInstance3D" parent="SkidMarks" unique_id=901018274]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sedt7")
+
+[node name="_MeshInstance3D_17590" type="MeshInstance3D" parent="SkidMarks" unique_id=144434152]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jx4td")
+
+[node name="_MeshInstance3D_17591" type="MeshInstance3D" parent="SkidMarks" unique_id=198066040]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_v0g2i")
+
+[node name="_MeshInstance3D_17592" type="MeshInstance3D" parent="SkidMarks" unique_id=1858338056]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dqkq0")
+
+[node name="_MeshInstance3D_17593" type="MeshInstance3D" parent="SkidMarks" unique_id=997119654]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_67ghi")
+
+[node name="_MeshInstance3D_17594" type="MeshInstance3D" parent="SkidMarks" unique_id=1824769478]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_rx8ha")
+
+[node name="_MeshInstance3D_17595" type="MeshInstance3D" parent="SkidMarks" unique_id=1143597130]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mql8r")
+
+[node name="_MeshInstance3D_17596" type="MeshInstance3D" parent="SkidMarks" unique_id=1428603550]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xgny8")
+
+[node name="_MeshInstance3D_17597" type="MeshInstance3D" parent="SkidMarks" unique_id=1772169327]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7gehb")
+
+[node name="_MeshInstance3D_17598" type="MeshInstance3D" parent="SkidMarks" unique_id=300320016]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4dcpn")
+
+[node name="_MeshInstance3D_17599" type="MeshInstance3D" parent="SkidMarks" unique_id=568143093]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ulhb5")
+
+[node name="_MeshInstance3D_17600" type="MeshInstance3D" parent="SkidMarks" unique_id=890700943]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vmsv1")
+
+[node name="_MeshInstance3D_17601" type="MeshInstance3D" parent="SkidMarks" unique_id=225901335]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7or81")
+
+[node name="_MeshInstance3D_17602" type="MeshInstance3D" parent="SkidMarks" unique_id=2018646075]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ivxwh")
+
+[node name="_MeshInstance3D_17603" type="MeshInstance3D" parent="SkidMarks" unique_id=1426534702]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_yxhuq")
+
+[node name="_MeshInstance3D_17604" type="MeshInstance3D" parent="SkidMarks" unique_id=1594636433]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7fijc")
+
+[node name="_MeshInstance3D_17605" type="MeshInstance3D" parent="SkidMarks" unique_id=2132940898]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_438an")
+
+[node name="_MeshInstance3D_17606" type="MeshInstance3D" parent="SkidMarks" unique_id=808640795]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_r1bip")
+
+[node name="_MeshInstance3D_17607" type="MeshInstance3D" parent="SkidMarks" unique_id=1866700441]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oevtd")
+
+[node name="_MeshInstance3D_17608" type="MeshInstance3D" parent="SkidMarks" unique_id=3426482]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dwr6y")
+
+[node name="_MeshInstance3D_17609" type="MeshInstance3D" parent="SkidMarks" unique_id=116512498]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_akjoe")
+
+[node name="_MeshInstance3D_17610" type="MeshInstance3D" parent="SkidMarks" unique_id=1331734642]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3h7m4")
+
+[node name="_MeshInstance3D_17611" type="MeshInstance3D" parent="SkidMarks" unique_id=1654711910]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_wut1p")
+
+[node name="_MeshInstance3D_17612" type="MeshInstance3D" parent="SkidMarks" unique_id=594383222]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hx74o")
+
+[node name="_MeshInstance3D_17613" type="MeshInstance3D" parent="SkidMarks" unique_id=2066143380]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vjo4k")
+
+[node name="_MeshInstance3D_17614" type="MeshInstance3D" parent="SkidMarks" unique_id=1110800400]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2c6ga")
+
+[node name="_MeshInstance3D_17615" type="MeshInstance3D" parent="SkidMarks" unique_id=1380018370]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pr0pq")
+
+[node name="_MeshInstance3D_17616" type="MeshInstance3D" parent="SkidMarks" unique_id=50998483]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5jpa4")
+
+[node name="_MeshInstance3D_17617" type="MeshInstance3D" parent="SkidMarks" unique_id=1049740668]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_f03fc")
+
+[node name="_MeshInstance3D_17618" type="MeshInstance3D" parent="SkidMarks" unique_id=1136107281]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_k5o7k")
+
+[node name="_MeshInstance3D_17619" type="MeshInstance3D" parent="SkidMarks" unique_id=504042834]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_45alo")
+
+[node name="_MeshInstance3D_17620" type="MeshInstance3D" parent="SkidMarks" unique_id=888243656]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nbl3a")
+
+[node name="_MeshInstance3D_17621" type="MeshInstance3D" parent="SkidMarks" unique_id=333357287]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dvbug")
+
+[node name="_MeshInstance3D_17622" type="MeshInstance3D" parent="SkidMarks" unique_id=1926355330]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oehrj")
+
+[node name="_MeshInstance3D_17623" type="MeshInstance3D" parent="SkidMarks" unique_id=698893130]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1sh22")
+
+[node name="_MeshInstance3D_17624" type="MeshInstance3D" parent="SkidMarks" unique_id=5269609]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2feva")
+
+[node name="_MeshInstance3D_17625" type="MeshInstance3D" parent="SkidMarks" unique_id=423794702]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3xvrl")
+
+[node name="_MeshInstance3D_17626" type="MeshInstance3D" parent="SkidMarks" unique_id=249966350]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vh3y5")
+
+[node name="_MeshInstance3D_17627" type="MeshInstance3D" parent="SkidMarks" unique_id=1244060753]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xs5vm")
+
+[node name="_MeshInstance3D_17628" type="MeshInstance3D" parent="SkidMarks" unique_id=1262447764]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ml8cv")
+
+[node name="_MeshInstance3D_17629" type="MeshInstance3D" parent="SkidMarks" unique_id=349381801]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_d2v20")
+
+[node name="_MeshInstance3D_17630" type="MeshInstance3D" parent="SkidMarks" unique_id=339984795]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hg4sm")
+
+[node name="_MeshInstance3D_17631" type="MeshInstance3D" parent="SkidMarks" unique_id=1351355557]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fq8rb")
+
+[node name="_MeshInstance3D_17632" type="MeshInstance3D" parent="SkidMarks" unique_id=842680080]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_y6afh")
+
+[node name="_MeshInstance3D_17633" type="MeshInstance3D" parent="SkidMarks" unique_id=1547739344]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ccj40")
+
+[node name="_MeshInstance3D_17634" type="MeshInstance3D" parent="SkidMarks" unique_id=1582765194]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sk01k")
+
+[node name="_MeshInstance3D_17635" type="MeshInstance3D" parent="SkidMarks" unique_id=1752264838]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sw1lk")
+
+[node name="_MeshInstance3D_17636" type="MeshInstance3D" parent="SkidMarks" unique_id=1832872777]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sm07o")
+
+[node name="_MeshInstance3D_17637" type="MeshInstance3D" parent="SkidMarks" unique_id=128151685]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hhmlk")
+
+[node name="_MeshInstance3D_17638" type="MeshInstance3D" parent="SkidMarks" unique_id=1441441079]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_17cqi")
+
+[node name="_MeshInstance3D_17639" type="MeshInstance3D" parent="SkidMarks" unique_id=1528386078]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_38euo")
+
+[node name="_MeshInstance3D_17640" type="MeshInstance3D" parent="SkidMarks" unique_id=2424252]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ojjna")
+
+[node name="_MeshInstance3D_17641" type="MeshInstance3D" parent="SkidMarks" unique_id=1240646906]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_8vwqh")
+
+[node name="_MeshInstance3D_17642" type="MeshInstance3D" parent="SkidMarks" unique_id=872241771]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_15th7")
+
+[node name="_MeshInstance3D_17643" type="MeshInstance3D" parent="SkidMarks" unique_id=120155078]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4g34j")
+
+[node name="_MeshInstance3D_17644" type="MeshInstance3D" parent="SkidMarks" unique_id=1947589989]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ddf1v")
+
+[node name="_MeshInstance3D_17645" type="MeshInstance3D" parent="SkidMarks" unique_id=1969493413]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_yc263")
+
+[node name="_MeshInstance3D_17646" type="MeshInstance3D" parent="SkidMarks" unique_id=1041427569]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dun87")
+
+[node name="_MeshInstance3D_17647" type="MeshInstance3D" parent="SkidMarks" unique_id=1202023617]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nxo12")
+
+[node name="_MeshInstance3D_17648" type="MeshInstance3D" parent="SkidMarks" unique_id=1974537660]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ud8a7")
+
+[node name="_MeshInstance3D_17649" type="MeshInstance3D" parent="SkidMarks" unique_id=1113163451]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ssqfw")
+
+[node name="_MeshInstance3D_17650" type="MeshInstance3D" parent="SkidMarks" unique_id=1880663641]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pp43j")
+
+[node name="_MeshInstance3D_17651" type="MeshInstance3D" parent="SkidMarks" unique_id=112860684]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_82w58")
+
+[node name="_MeshInstance3D_17652" type="MeshInstance3D" parent="SkidMarks" unique_id=1198615583]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7pskc")
+
+[node name="_MeshInstance3D_17653" type="MeshInstance3D" parent="SkidMarks" unique_id=2131441941]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1lx6l")
+
+[node name="_MeshInstance3D_17654" type="MeshInstance3D" parent="SkidMarks" unique_id=244039241]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_b225g")
+
+[node name="_MeshInstance3D_17655" type="MeshInstance3D" parent="SkidMarks" unique_id=1364359028]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6djsj")
+
+[node name="_MeshInstance3D_17656" type="MeshInstance3D" parent="SkidMarks" unique_id=198375708]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cuwth")
+
+[node name="_MeshInstance3D_17657" type="MeshInstance3D" parent="SkidMarks" unique_id=1145800748]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qkyog")
+
+[node name="_MeshInstance3D_17658" type="MeshInstance3D" parent="SkidMarks" unique_id=381972230]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0ng5i")
+
+[node name="_MeshInstance3D_17659" type="MeshInstance3D" parent="SkidMarks" unique_id=1333274987]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jjqbb")
+
+[node name="_MeshInstance3D_17660" type="MeshInstance3D" parent="SkidMarks" unique_id=1545118971]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_g42d7")
+
+[node name="_MeshInstance3D_17661" type="MeshInstance3D" parent="SkidMarks" unique_id=431004868]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kgd5u")
+
+[node name="_MeshInstance3D_17662" type="MeshInstance3D" parent="SkidMarks" unique_id=1199031668]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vsxvc")
+
+[node name="_MeshInstance3D_17663" type="MeshInstance3D" parent="SkidMarks" unique_id=1721730716]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_djt3v")
+
+[node name="_MeshInstance3D_17664" type="MeshInstance3D" parent="SkidMarks" unique_id=1861250605]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qpm5b")
+
+[node name="_MeshInstance3D_17665" type="MeshInstance3D" parent="SkidMarks" unique_id=1463924205]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_eu7g4")
+
+[node name="_MeshInstance3D_17666" type="MeshInstance3D" parent="SkidMarks" unique_id=890982992]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o7gem")
+
+[node name="_MeshInstance3D_17667" type="MeshInstance3D" parent="SkidMarks" unique_id=131729782]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vimiu")
+
+[node name="_MeshInstance3D_17668" type="MeshInstance3D" parent="SkidMarks" unique_id=639140010]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_66wc8")
+
+[node name="_MeshInstance3D_17669" type="MeshInstance3D" parent="SkidMarks" unique_id=2121771147]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_21dy1")
+
+[node name="_MeshInstance3D_17670" type="MeshInstance3D" parent="SkidMarks" unique_id=175073039]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xsscd")
+
+[node name="_MeshInstance3D_17671" type="MeshInstance3D" parent="SkidMarks" unique_id=93902492]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7py7q")
+
+[node name="_MeshInstance3D_17672" type="MeshInstance3D" parent="SkidMarks" unique_id=1562632557]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_375jt")
+
+[node name="_MeshInstance3D_17673" type="MeshInstance3D" parent="SkidMarks" unique_id=677329450]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xbdv8")
+
+[node name="_MeshInstance3D_17674" type="MeshInstance3D" parent="SkidMarks" unique_id=565314922]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dx0jr")
+
+[node name="_MeshInstance3D_17675" type="MeshInstance3D" parent="SkidMarks" unique_id=114423753]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6wjcq")
+
+[node name="_MeshInstance3D_17676" type="MeshInstance3D" parent="SkidMarks" unique_id=634320743]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qa7es")
+
+[node name="_MeshInstance3D_17677" type="MeshInstance3D" parent="SkidMarks" unique_id=153026261]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o2gd3")
+
+[node name="_MeshInstance3D_17678" type="MeshInstance3D" parent="SkidMarks" unique_id=623205920]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_orvxp")
+
+[node name="_MeshInstance3D_17679" type="MeshInstance3D" parent="SkidMarks" unique_id=1215124069]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_d1v5e")
+
+[node name="_MeshInstance3D_17680" type="MeshInstance3D" parent="SkidMarks" unique_id=50477108]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pnfoj")
+
+[node name="_MeshInstance3D_17681" type="MeshInstance3D" parent="SkidMarks" unique_id=602782887]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_8uaph")
+
+[node name="_MeshInstance3D_17682" type="MeshInstance3D" parent="SkidMarks" unique_id=1118129748]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gofai")
+
+[node name="_MeshInstance3D_17683" type="MeshInstance3D" parent="SkidMarks" unique_id=481272873]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_70bai")
+
+[node name="_MeshInstance3D_17684" type="MeshInstance3D" parent="SkidMarks" unique_id=1767918597]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mmbd2")
+
+[node name="_MeshInstance3D_17685" type="MeshInstance3D" parent="SkidMarks" unique_id=2062001967]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_x8du5")
+
+[node name="_MeshInstance3D_17686" type="MeshInstance3D" parent="SkidMarks" unique_id=1796179342]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mt4la")
+
+[node name="_MeshInstance3D_17687" type="MeshInstance3D" parent="SkidMarks" unique_id=1722881020]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_j0w5j")
+
+[node name="_MeshInstance3D_17688" type="MeshInstance3D" parent="SkidMarks" unique_id=2091098204]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_snxq5")
+
+[node name="_MeshInstance3D_17689" type="MeshInstance3D" parent="SkidMarks" unique_id=1667568001]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nbvon")
+
+[node name="_MeshInstance3D_17690" type="MeshInstance3D" parent="SkidMarks" unique_id=1589563074]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_etyei")
+
+[node name="_MeshInstance3D_17691" type="MeshInstance3D" parent="SkidMarks" unique_id=325278597]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_auhec")
+
+[node name="_MeshInstance3D_17692" type="MeshInstance3D" parent="SkidMarks" unique_id=1076803948]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_p6dde")
+
+[node name="_MeshInstance3D_17693" type="MeshInstance3D" parent="SkidMarks" unique_id=731733823]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7jagg")
+
+[node name="_MeshInstance3D_17694" type="MeshInstance3D" parent="SkidMarks" unique_id=547418728]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7m825")
+
+[node name="_MeshInstance3D_17695" type="MeshInstance3D" parent="SkidMarks" unique_id=596208041]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mpwfa")
+
+[node name="_MeshInstance3D_17696" type="MeshInstance3D" parent="SkidMarks" unique_id=362595439]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vi3pv")
+
+[node name="_MeshInstance3D_17697" type="MeshInstance3D" parent="SkidMarks" unique_id=1690866112]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5rx7w")
+
+[node name="_MeshInstance3D_17698" type="MeshInstance3D" parent="SkidMarks" unique_id=1847107157]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_8hpjh")
+
+[node name="_MeshInstance3D_17699" type="MeshInstance3D" parent="SkidMarks" unique_id=792560781]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_17ahf")
+
+[node name="_MeshInstance3D_17700" type="MeshInstance3D" parent="SkidMarks" unique_id=1233233110]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qni0l")
+
+[node name="_MeshInstance3D_17701" type="MeshInstance3D" parent="SkidMarks" unique_id=1853347694]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xixbe")
+
+[node name="_MeshInstance3D_17702" type="MeshInstance3D" parent="SkidMarks" unique_id=571953796]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5cm4i")
+
+[node name="_MeshInstance3D_17703" type="MeshInstance3D" parent="SkidMarks" unique_id=853877506]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mvfbm")
+
+[node name="_MeshInstance3D_17704" type="MeshInstance3D" parent="SkidMarks" unique_id=457093682]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1jell")
+
+[node name="_MeshInstance3D_17705" type="MeshInstance3D" parent="SkidMarks" unique_id=1602770180]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_wtsfg")
+
+[node name="_MeshInstance3D_17706" type="MeshInstance3D" parent="SkidMarks" unique_id=1819674881]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_u0mms")
+
+[node name="_MeshInstance3D_17707" type="MeshInstance3D" parent="SkidMarks" unique_id=1780246682]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2cs1n")
+
+[node name="_MeshInstance3D_17708" type="MeshInstance3D" parent="SkidMarks" unique_id=1465788914]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_8sw56")
+
+[node name="_MeshInstance3D_17709" type="MeshInstance3D" parent="SkidMarks" unique_id=1532736964]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qwnon")
+
+[node name="_MeshInstance3D_17710" type="MeshInstance3D" parent="SkidMarks" unique_id=922435255]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6ratp")
+
+[node name="_MeshInstance3D_17711" type="MeshInstance3D" parent="SkidMarks" unique_id=702566410]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_c7o8q")
+
+[node name="_MeshInstance3D_17712" type="MeshInstance3D" parent="SkidMarks" unique_id=1681037715]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o5bmw")
+
+[node name="_MeshInstance3D_17713" type="MeshInstance3D" parent="SkidMarks" unique_id=877361785]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tqcm3")
+
+[node name="_MeshInstance3D_17714" type="MeshInstance3D" parent="SkidMarks" unique_id=900847163]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mmkjb")
+
+[node name="_MeshInstance3D_17715" type="MeshInstance3D" parent="SkidMarks" unique_id=523644323]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_e2w6f")
+
+[node name="_MeshInstance3D_17716" type="MeshInstance3D" parent="SkidMarks" unique_id=1065413475]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tfkve")
+
+[node name="_MeshInstance3D_17717" type="MeshInstance3D" parent="SkidMarks" unique_id=1435919596]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1x0t6")
+
+[node name="_MeshInstance3D_17718" type="MeshInstance3D" parent="SkidMarks" unique_id=1924870325]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_w1qmh")
+
+[node name="_MeshInstance3D_17719" type="MeshInstance3D" parent="SkidMarks" unique_id=1689873739]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3pw0t")
+
+[node name="_MeshInstance3D_17720" type="MeshInstance3D" parent="SkidMarks" unique_id=1830397870]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fro0j")
+
+[node name="_MeshInstance3D_17721" type="MeshInstance3D" parent="SkidMarks" unique_id=1588065815]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jmmyy")
+
+[node name="_MeshInstance3D_17722" type="MeshInstance3D" parent="SkidMarks" unique_id=2022673812]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kph78")
+
+[node name="_MeshInstance3D_17723" type="MeshInstance3D" parent="SkidMarks" unique_id=27582422]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_abia2")
+
+[node name="_MeshInstance3D_17724" type="MeshInstance3D" parent="SkidMarks" unique_id=1650911719]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mlrpv")
+
+[node name="_MeshInstance3D_17725" type="MeshInstance3D" parent="SkidMarks" unique_id=961395112]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mfm01")
+
+[node name="_MeshInstance3D_17726" type="MeshInstance3D" parent="SkidMarks" unique_id=545673428]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qlba0")
+
+[node name="_MeshInstance3D_17727" type="MeshInstance3D" parent="SkidMarks" unique_id=116728491]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ymiry")
+
+[node name="_MeshInstance3D_17728" type="MeshInstance3D" parent="SkidMarks" unique_id=75499531]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_q7sgw")
+
+[node name="_MeshInstance3D_17729" type="MeshInstance3D" parent="SkidMarks" unique_id=1791794993]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1w7fq")
+
+[node name="_MeshInstance3D_17730" type="MeshInstance3D" parent="SkidMarks" unique_id=1301792601]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cegmj")
+
+[node name="_MeshInstance3D_17731" type="MeshInstance3D" parent="SkidMarks" unique_id=964560007]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_x7vi3")
+
+[node name="_MeshInstance3D_17732" type="MeshInstance3D" parent="SkidMarks" unique_id=24830565]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_i8et1")
+
+[node name="_MeshInstance3D_17733" type="MeshInstance3D" parent="SkidMarks" unique_id=514961793]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kyy8r")
+
+[node name="_MeshInstance3D_17734" type="MeshInstance3D" parent="SkidMarks" unique_id=388330332]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4anvx")
+
+[node name="_MeshInstance3D_17735" type="MeshInstance3D" parent="SkidMarks" unique_id=1852224417]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hkpqn")
+
+[node name="_MeshInstance3D_17736" type="MeshInstance3D" parent="SkidMarks" unique_id=1730359799]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_63jub")
+
+[node name="_MeshInstance3D_17737" type="MeshInstance3D" parent="SkidMarks" unique_id=714871900]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0vqi4")
+
+[node name="_MeshInstance3D_17738" type="MeshInstance3D" parent="SkidMarks" unique_id=40359532]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_m1gur")
+
+[node name="_MeshInstance3D_17739" type="MeshInstance3D" parent="SkidMarks" unique_id=1622616419]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_f4een")
+
+[node name="_MeshInstance3D_17740" type="MeshInstance3D" parent="SkidMarks" unique_id=1697717850]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_eapi2")
+
+[node name="_MeshInstance3D_17741" type="MeshInstance3D" parent="SkidMarks" unique_id=1105529748]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_et4at")
+
+[node name="_MeshInstance3D_17742" type="MeshInstance3D" parent="SkidMarks" unique_id=1858103275]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_251pu")
+
+[node name="_MeshInstance3D_17743" type="MeshInstance3D" parent="SkidMarks" unique_id=1060621139]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_auu0f")
+
+[node name="_MeshInstance3D_17744" type="MeshInstance3D" parent="SkidMarks" unique_id=1662495315]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3f7ot")
+
+[node name="_MeshInstance3D_17745" type="MeshInstance3D" parent="SkidMarks" unique_id=164426645]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ek6qo")
+
+[node name="_MeshInstance3D_17746" type="MeshInstance3D" parent="SkidMarks" unique_id=611865274]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uw260")
+
+[node name="_MeshInstance3D_17747" type="MeshInstance3D" parent="SkidMarks" unique_id=273908562]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_03p6o")
+
+[node name="_MeshInstance3D_17748" type="MeshInstance3D" parent="SkidMarks" unique_id=711425958]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6ns3w")
+
+[node name="_MeshInstance3D_17749" type="MeshInstance3D" parent="SkidMarks" unique_id=96986637]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mq2p7")
+
+[node name="_MeshInstance3D_17750" type="MeshInstance3D" parent="SkidMarks" unique_id=887228061]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_axpyk")
+
+[node name="_MeshInstance3D_17751" type="MeshInstance3D" parent="SkidMarks" unique_id=293431416]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_owps2")
+
+[node name="_MeshInstance3D_17752" type="MeshInstance3D" parent="SkidMarks" unique_id=898497587]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_rahql")
+
+[node name="_MeshInstance3D_17753" type="MeshInstance3D" parent="SkidMarks" unique_id=335784073]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1ydhi")
+
+[node name="_MeshInstance3D_17754" type="MeshInstance3D" parent="SkidMarks" unique_id=241701054]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_p35i2")
+
+[node name="_MeshInstance3D_17755" type="MeshInstance3D" parent="SkidMarks" unique_id=1127857929]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_w0gfm")
+
+[node name="_MeshInstance3D_17756" type="MeshInstance3D" parent="SkidMarks" unique_id=2086042718]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_x4uxk")
+
+[node name="_MeshInstance3D_17757" type="MeshInstance3D" parent="SkidMarks" unique_id=480398190]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3mvit")
+
+[node name="_MeshInstance3D_17758" type="MeshInstance3D" parent="SkidMarks" unique_id=1406146455]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_d5xks")
+
+[node name="_MeshInstance3D_17759" type="MeshInstance3D" parent="SkidMarks" unique_id=588798238]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jdqk6")
+
+[node name="_MeshInstance3D_17760" type="MeshInstance3D" parent="SkidMarks" unique_id=456086753]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uwymg")
+
+[node name="_MeshInstance3D_17761" type="MeshInstance3D" parent="SkidMarks" unique_id=475203710]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_j3qeu")
+
+[node name="_MeshInstance3D_17762" type="MeshInstance3D" parent="SkidMarks" unique_id=1557062685]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5qe26")
+
+[node name="_MeshInstance3D_17763" type="MeshInstance3D" parent="SkidMarks" unique_id=754394654]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fny1q")
+
+[node name="_MeshInstance3D_17764" type="MeshInstance3D" parent="SkidMarks" unique_id=1867534381]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5nnpe")
+
+[node name="_MeshInstance3D_17765" type="MeshInstance3D" parent="SkidMarks" unique_id=2077085425]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kp6aj")
+
+[node name="_MeshInstance3D_17766" type="MeshInstance3D" parent="SkidMarks" unique_id=569865660]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_u1pdc")
+
+[node name="_MeshInstance3D_17767" type="MeshInstance3D" parent="SkidMarks" unique_id=505874195]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5chfh")
+
+[node name="_MeshInstance3D_17768" type="MeshInstance3D" parent="SkidMarks" unique_id=61039062]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5p4a7")
+
+[node name="_MeshInstance3D_17769" type="MeshInstance3D" parent="SkidMarks" unique_id=334555090]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gbwxy")
+
+[node name="_MeshInstance3D_17770" type="MeshInstance3D" parent="SkidMarks" unique_id=794040877]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0opud")
+
+[node name="_MeshInstance3D_17771" type="MeshInstance3D" parent="SkidMarks" unique_id=865420478]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_y8j4q")
+
+[node name="_MeshInstance3D_17772" type="MeshInstance3D" parent="SkidMarks" unique_id=1507686259]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cntcj")
+
+[node name="_MeshInstance3D_17773" type="MeshInstance3D" parent="SkidMarks" unique_id=411745324]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3e0s3")
+
+[node name="_MeshInstance3D_17774" type="MeshInstance3D" parent="SkidMarks" unique_id=1489680619]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_f3ggd")
+
+[node name="_MeshInstance3D_17775" type="MeshInstance3D" parent="SkidMarks" unique_id=1095027131]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_c3ent")
+
+[node name="_MeshInstance3D_17776" type="MeshInstance3D" parent="SkidMarks" unique_id=1708957858]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tsax4")
+
+[node name="_MeshInstance3D_17777" type="MeshInstance3D" parent="SkidMarks" unique_id=1512092761]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_lbrk2")
+
+[node name="_MeshInstance3D_17778" type="MeshInstance3D" parent="SkidMarks" unique_id=1114344362]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_bewf0")
+
+[node name="_MeshInstance3D_17779" type="MeshInstance3D" parent="SkidMarks" unique_id=539075155]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_31ehm")
+
+[node name="_MeshInstance3D_17780" type="MeshInstance3D" parent="SkidMarks" unique_id=1973687192]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1cpx8")
+
+[node name="_MeshInstance3D_17781" type="MeshInstance3D" parent="SkidMarks" unique_id=2059563673]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_elauw")
+
+[node name="_MeshInstance3D_17782" type="MeshInstance3D" parent="SkidMarks" unique_id=41510788]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_a1hn4")
+
+[node name="_MeshInstance3D_17783" type="MeshInstance3D" parent="SkidMarks" unique_id=2039923640]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_x3qab")
+
+[node name="_MeshInstance3D_17784" type="MeshInstance3D" parent="SkidMarks" unique_id=547037153]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cx532")
+
+[node name="_MeshInstance3D_17785" type="MeshInstance3D" parent="SkidMarks" unique_id=977773452]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_g3pt6")
+
+[node name="_MeshInstance3D_17786" type="MeshInstance3D" parent="SkidMarks" unique_id=1811212726]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_k61do")
+
+[node name="_MeshInstance3D_17787" type="MeshInstance3D" parent="SkidMarks" unique_id=1906800093]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_35xoe")
+
+[node name="_MeshInstance3D_17788" type="MeshInstance3D" parent="SkidMarks" unique_id=682647862]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_86run")
+
+[node name="_MeshInstance3D_17789" type="MeshInstance3D" parent="SkidMarks" unique_id=794116224]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oikqy")
+
+[node name="_MeshInstance3D_17790" type="MeshInstance3D" parent="SkidMarks" unique_id=1888589049]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0vomv")
+
+[node name="_MeshInstance3D_17791" type="MeshInstance3D" parent="SkidMarks" unique_id=210185490]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_62b7f")
+
+[node name="_MeshInstance3D_17792" type="MeshInstance3D" parent="SkidMarks" unique_id=470415061]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gpoif")
+
+[node name="_MeshInstance3D_17793" type="MeshInstance3D" parent="SkidMarks" unique_id=1264435472]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6pwav")
+
+[node name="_MeshInstance3D_17794" type="MeshInstance3D" parent="SkidMarks" unique_id=2069171998]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2qesq")
+
+[node name="_MeshInstance3D_17795" type="MeshInstance3D" parent="SkidMarks" unique_id=1798588748]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gdu63")
+
+[node name="_MeshInstance3D_17796" type="MeshInstance3D" parent="SkidMarks" unique_id=1696930288]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fqes6")
+
+[node name="_MeshInstance3D_17797" type="MeshInstance3D" parent="SkidMarks" unique_id=113472823]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5fq4b")
+
+[node name="_MeshInstance3D_17798" type="MeshInstance3D" parent="SkidMarks" unique_id=1815420792]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_p76ar")
+
+[node name="_MeshInstance3D_17799" type="MeshInstance3D" parent="SkidMarks" unique_id=94778889]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_umogt")
+
+[node name="_MeshInstance3D_17800" type="MeshInstance3D" parent="SkidMarks" unique_id=392636376]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tlfr0")
+
+[node name="_MeshInstance3D_17801" type="MeshInstance3D" parent="SkidMarks" unique_id=250565680]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nkau8")
+
+[node name="_MeshInstance3D_17802" type="MeshInstance3D" parent="SkidMarks" unique_id=756780815]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_52b84")
+
+[node name="_MeshInstance3D_17803" type="MeshInstance3D" parent="SkidMarks" unique_id=1357712001]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dbur7")
+
+[node name="_MeshInstance3D_17804" type="MeshInstance3D" parent="SkidMarks" unique_id=784568989]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_d3gqg")
+
+[node name="_MeshInstance3D_17805" type="MeshInstance3D" parent="SkidMarks" unique_id=720070424]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_efatb")
+
+[node name="_MeshInstance3D_17806" type="MeshInstance3D" parent="SkidMarks" unique_id=352884239]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6ra4r")
+
+[node name="_MeshInstance3D_17807" type="MeshInstance3D" parent="SkidMarks" unique_id=1879614596]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vrwqc")
+
+[node name="_MeshInstance3D_17808" type="MeshInstance3D" parent="SkidMarks" unique_id=1314976087]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_y4r5o")
+
+[node name="_MeshInstance3D_17809" type="MeshInstance3D" parent="SkidMarks" unique_id=1925414767]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mqvqc")
+
+[node name="_MeshInstance3D_17810" type="MeshInstance3D" parent="SkidMarks" unique_id=1955564843]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_penxd")
+
+[node name="_MeshInstance3D_17811" type="MeshInstance3D" parent="SkidMarks" unique_id=780125951]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3vnnc")
+
+[node name="_MeshInstance3D_17812" type="MeshInstance3D" parent="SkidMarks" unique_id=453972667]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o5rtj")
+
+[node name="_MeshInstance3D_17813" type="MeshInstance3D" parent="SkidMarks" unique_id=615148141]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xh3pc")
+
+[node name="_MeshInstance3D_17814" type="MeshInstance3D" parent="SkidMarks" unique_id=1726763654]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_upas4")
+
+[node name="_MeshInstance3D_17815" type="MeshInstance3D" parent="SkidMarks" unique_id=1573283317]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_as1xx")
+
+[node name="_MeshInstance3D_17816" type="MeshInstance3D" parent="SkidMarks" unique_id=467024756]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1qioa")
+
+[node name="_MeshInstance3D_17817" type="MeshInstance3D" parent="SkidMarks" unique_id=501873333]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_bitm3")
+
+[node name="_MeshInstance3D_17818" type="MeshInstance3D" parent="SkidMarks" unique_id=1231753104]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jw8ds")
+
+[node name="_MeshInstance3D_17819" type="MeshInstance3D" parent="SkidMarks" unique_id=1786750821]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uywy5")
+
+[node name="_MeshInstance3D_17820" type="MeshInstance3D" parent="SkidMarks" unique_id=2125189462]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_t4tax")
+
+[node name="_MeshInstance3D_17821" type="MeshInstance3D" parent="SkidMarks" unique_id=1953734640]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ksosi")
+
+[node name="_MeshInstance3D_17822" type="MeshInstance3D" parent="SkidMarks" unique_id=1455407031]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_w7um1")
+
+[node name="_MeshInstance3D_17823" type="MeshInstance3D" parent="SkidMarks" unique_id=1602254298]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ju6dx")
+
+[node name="_MeshInstance3D_17824" type="MeshInstance3D" parent="SkidMarks" unique_id=985708855]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1u1ob")
+
+[node name="_MeshInstance3D_17825" type="MeshInstance3D" parent="SkidMarks" unique_id=646156967]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pt6vt")
+
+[node name="_MeshInstance3D_17826" type="MeshInstance3D" parent="SkidMarks" unique_id=1085910407]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hldsw")
+
+[node name="_MeshInstance3D_17827" type="MeshInstance3D" parent="SkidMarks" unique_id=1912036914]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_m2mpb")
+
+[node name="_MeshInstance3D_17828" type="MeshInstance3D" parent="SkidMarks" unique_id=781146422]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_b3rvg")
+
+[node name="_MeshInstance3D_17829" type="MeshInstance3D" parent="SkidMarks" unique_id=846023040]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_le2cr")
+
+[node name="_MeshInstance3D_17830" type="MeshInstance3D" parent="SkidMarks" unique_id=1817513427]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_j2goc")
+
+[node name="_MeshInstance3D_17831" type="MeshInstance3D" parent="SkidMarks" unique_id=715935274]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nj5wr")
+
+[node name="_MeshInstance3D_17832" type="MeshInstance3D" parent="SkidMarks" unique_id=1398878225]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o8huf")
+
+[node name="_MeshInstance3D_17833" type="MeshInstance3D" parent="SkidMarks" unique_id=1194258094]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ecmmk")
+
+[node name="_MeshInstance3D_17834" type="MeshInstance3D" parent="SkidMarks" unique_id=32407281]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_j4ewa")
+
+[node name="_MeshInstance3D_17835" type="MeshInstance3D" parent="SkidMarks" unique_id=1683163244]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uik2r")
+
+[node name="_MeshInstance3D_17836" type="MeshInstance3D" parent="SkidMarks" unique_id=1342548603]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oyiua")
+
+[node name="_MeshInstance3D_17837" type="MeshInstance3D" parent="SkidMarks" unique_id=1246492003]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vpvxi")
+
+[node name="_MeshInstance3D_17838" type="MeshInstance3D" parent="SkidMarks" unique_id=735953805]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qq73p")
+
+[node name="_MeshInstance3D_17839" type="MeshInstance3D" parent="SkidMarks" unique_id=1418064132]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_c4viq")
+
+[node name="_MeshInstance3D_17840" type="MeshInstance3D" parent="SkidMarks" unique_id=359094183]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_bmii3")
+
+[node name="_MeshInstance3D_17841" type="MeshInstance3D" parent="SkidMarks" unique_id=37748582]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jpr37")
+
+[node name="_MeshInstance3D_17842" type="MeshInstance3D" parent="SkidMarks" unique_id=1374132156]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_77355")
+
+[node name="_MeshInstance3D_17843" type="MeshInstance3D" parent="SkidMarks" unique_id=614632125]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_rigwg")
+
+[node name="_MeshInstance3D_17844" type="MeshInstance3D" parent="SkidMarks" unique_id=1195536445]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4qaao")
+
+[node name="_MeshInstance3D_17845" type="MeshInstance3D" parent="SkidMarks" unique_id=16797634]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3gaxa")
+
+[node name="_MeshInstance3D_17846" type="MeshInstance3D" parent="SkidMarks" unique_id=1247436479]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_li2us")
+
+[node name="_MeshInstance3D_17847" type="MeshInstance3D" parent="SkidMarks" unique_id=1723172300]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5b2th")
+
+[node name="_MeshInstance3D_17848" type="MeshInstance3D" parent="SkidMarks" unique_id=23420237]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hxeab")
+
+[node name="_MeshInstance3D_17849" type="MeshInstance3D" parent="SkidMarks" unique_id=106176736]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qdsxo")
+
+[node name="_MeshInstance3D_17850" type="MeshInstance3D" parent="SkidMarks" unique_id=1435568807]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kfnoc")
+
+[node name="_MeshInstance3D_17851" type="MeshInstance3D" parent="SkidMarks" unique_id=1358153296]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_r1flf")
+
+[node name="_MeshInstance3D_17852" type="MeshInstance3D" parent="SkidMarks" unique_id=1841335473]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_klswy")
+
+[node name="_MeshInstance3D_17853" type="MeshInstance3D" parent="SkidMarks" unique_id=1396247228]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ns5cs")
+
+[node name="_MeshInstance3D_17854" type="MeshInstance3D" parent="SkidMarks" unique_id=1490610011]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_66bgt")
+
+[node name="_MeshInstance3D_17855" type="MeshInstance3D" parent="SkidMarks" unique_id=1506609095]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ijrps")
+
+[node name="_MeshInstance3D_17856" type="MeshInstance3D" parent="SkidMarks" unique_id=1089135333]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qsvsc")
+
+[node name="_MeshInstance3D_17857" type="MeshInstance3D" parent="SkidMarks" unique_id=483265738]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4nsvd")
+
+[node name="_MeshInstance3D_17858" type="MeshInstance3D" parent="SkidMarks" unique_id=1440693470]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_v74ph")
+
+[node name="_MeshInstance3D_17859" type="MeshInstance3D" parent="SkidMarks" unique_id=1447693434]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4gsxm")
+
+[node name="_MeshInstance3D_17860" type="MeshInstance3D" parent="SkidMarks" unique_id=74997806]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4fsir")
+
+[node name="_MeshInstance3D_17861" type="MeshInstance3D" parent="SkidMarks" unique_id=221770207]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ci3l5")
+
+[node name="_MeshInstance3D_17862" type="MeshInstance3D" parent="SkidMarks" unique_id=1411680957]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_v0pjp")
+
+[node name="_MeshInstance3D_17863" type="MeshInstance3D" parent="SkidMarks" unique_id=1845907504]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7w6sv")
+
+[node name="_MeshInstance3D_17864" type="MeshInstance3D" parent="SkidMarks" unique_id=440741538]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0sna0")
+
+[node name="_MeshInstance3D_17865" type="MeshInstance3D" parent="SkidMarks" unique_id=1442740680]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_0koyt")
+
+[node name="_MeshInstance3D_17866" type="MeshInstance3D" parent="SkidMarks" unique_id=1167956334]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hrk85")
+
+[node name="_MeshInstance3D_17867" type="MeshInstance3D" parent="SkidMarks" unique_id=860267179]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2i3di")
+
+[node name="_MeshInstance3D_17868" type="MeshInstance3D" parent="SkidMarks" unique_id=156469644]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_37mky")
+
+[node name="_MeshInstance3D_17869" type="MeshInstance3D" parent="SkidMarks" unique_id=2003187256]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jemus")
+
+[node name="_MeshInstance3D_17870" type="MeshInstance3D" parent="SkidMarks" unique_id=468555072]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_43ajn")
+
+[node name="_MeshInstance3D_17871" type="MeshInstance3D" parent="SkidMarks" unique_id=654827167]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6hbvu")
+
+[node name="_MeshInstance3D_17872" type="MeshInstance3D" parent="SkidMarks" unique_id=1730885614]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sfw2v")
+
+[node name="_MeshInstance3D_17873" type="MeshInstance3D" parent="SkidMarks" unique_id=866723911]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o4rfc")
+
+[node name="_MeshInstance3D_17874" type="MeshInstance3D" parent="SkidMarks" unique_id=1730326177]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_75puw")
+
+[node name="_MeshInstance3D_17875" type="MeshInstance3D" parent="SkidMarks" unique_id=1028458677]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_11s4t")
+
+[node name="_MeshInstance3D_17876" type="MeshInstance3D" parent="SkidMarks" unique_id=2106195353]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nclfd")
+
+[node name="_MeshInstance3D_17877" type="MeshInstance3D" parent="SkidMarks" unique_id=1030966210]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qohp4")
+
+[node name="_MeshInstance3D_17878" type="MeshInstance3D" parent="SkidMarks" unique_id=965567724]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_s0grs")
+
+[node name="_MeshInstance3D_17879" type="MeshInstance3D" parent="SkidMarks" unique_id=1017424311]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sw6ux")
+
+[node name="_MeshInstance3D_17880" type="MeshInstance3D" parent="SkidMarks" unique_id=1682719384]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_efng2")
+
+[node name="_MeshInstance3D_17881" type="MeshInstance3D" parent="SkidMarks" unique_id=339374131]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jnqtm")
+
+[node name="_MeshInstance3D_17882" type="MeshInstance3D" parent="SkidMarks" unique_id=770229421]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_e3kkd")
+
+[node name="_MeshInstance3D_17883" type="MeshInstance3D" parent="SkidMarks" unique_id=220306917]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_23285")
+
+[node name="_MeshInstance3D_17884" type="MeshInstance3D" parent="SkidMarks" unique_id=625997370]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uipn6")
+
+[node name="_MeshInstance3D_17885" type="MeshInstance3D" parent="SkidMarks" unique_id=1432206879]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_yrrfx")
+
+[node name="_MeshInstance3D_17886" type="MeshInstance3D" parent="SkidMarks" unique_id=1476316219]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pmv0j")
+
+[node name="_MeshInstance3D_17887" type="MeshInstance3D" parent="SkidMarks" unique_id=304734754]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_31qxk")
+
+[node name="_MeshInstance3D_17888" type="MeshInstance3D" parent="SkidMarks" unique_id=678111588]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pkotx")
+
+[node name="_MeshInstance3D_17889" type="MeshInstance3D" parent="SkidMarks" unique_id=1691265526]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qkapn")
+
+[node name="_MeshInstance3D_17890" type="MeshInstance3D" parent="SkidMarks" unique_id=154776076]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_euvjg")
+
+[node name="_MeshInstance3D_17891" type="MeshInstance3D" parent="SkidMarks" unique_id=1585526394]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7u58e")
+
+[node name="_MeshInstance3D_17892" type="MeshInstance3D" parent="SkidMarks" unique_id=1641255071]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_m6x5s")
+
+[node name="_MeshInstance3D_17893" type="MeshInstance3D" parent="SkidMarks" unique_id=1275621362]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_15kad")
+
+[node name="_MeshInstance3D_17894" type="MeshInstance3D" parent="SkidMarks" unique_id=197828279]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_m6mlg")
+
+[node name="_MeshInstance3D_17895" type="MeshInstance3D" parent="SkidMarks" unique_id=1105234866]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2nfs0")
+
+[node name="_MeshInstance3D_17896" type="MeshInstance3D" parent="SkidMarks" unique_id=111394982]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_013nc")
+
+[node name="_MeshInstance3D_17897" type="MeshInstance3D" parent="SkidMarks" unique_id=748210560]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nocsp")
+
+[node name="_MeshInstance3D_17898" type="MeshInstance3D" parent="SkidMarks" unique_id=1485342932]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1foau")
+
+[node name="_MeshInstance3D_17899" type="MeshInstance3D" parent="SkidMarks" unique_id=2096057296]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ghhy3")
+
+[node name="_MeshInstance3D_17900" type="MeshInstance3D" parent="SkidMarks" unique_id=2029909025]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_m4kn3")
+
+[node name="_MeshInstance3D_17901" type="MeshInstance3D" parent="SkidMarks" unique_id=1400928955]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_iv0l1")
+
+[node name="_MeshInstance3D_17902" type="MeshInstance3D" parent="SkidMarks" unique_id=1248630265]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dwjl7")
+
+[node name="_MeshInstance3D_17903" type="MeshInstance3D" parent="SkidMarks" unique_id=1714881415]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4ndju")
+
+[node name="_MeshInstance3D_17904" type="MeshInstance3D" parent="SkidMarks" unique_id=1325832745]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ettst")
+
+[node name="_MeshInstance3D_17905" type="MeshInstance3D" parent="SkidMarks" unique_id=359658514]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_psqhy")
+
+[node name="_MeshInstance3D_17906" type="MeshInstance3D" parent="SkidMarks" unique_id=1462017766]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_e0tih")
+
+[node name="_MeshInstance3D_17907" type="MeshInstance3D" parent="SkidMarks" unique_id=1075937027]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_iiv5i")
+
+[node name="_MeshInstance3D_17908" type="MeshInstance3D" parent="SkidMarks" unique_id=1363755196]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_63y3o")
+
+[node name="_MeshInstance3D_17909" type="MeshInstance3D" parent="SkidMarks" unique_id=1642341456]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_eo2wt")
+
+[node name="_MeshInstance3D_17910" type="MeshInstance3D" parent="SkidMarks" unique_id=529819900]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_qsrsn")
+
+[node name="_MeshInstance3D_17911" type="MeshInstance3D" parent="SkidMarks" unique_id=1163747518]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_l4ijf")
+
+[node name="_MeshInstance3D_17912" type="MeshInstance3D" parent="SkidMarks" unique_id=840529173]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nan3f")
+
+[node name="_MeshInstance3D_17913" type="MeshInstance3D" parent="SkidMarks" unique_id=550643107]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mvwd2")
+
+[node name="_MeshInstance3D_17914" type="MeshInstance3D" parent="SkidMarks" unique_id=167884622]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_q22bb")
+
+[node name="_MeshInstance3D_17915" type="MeshInstance3D" parent="SkidMarks" unique_id=1103055570]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1sff1")
+
+[node name="_MeshInstance3D_17916" type="MeshInstance3D" parent="SkidMarks" unique_id=1328143185]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_w2cvj")
+
+[node name="_MeshInstance3D_17917" type="MeshInstance3D" parent="SkidMarks" unique_id=1688825202]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4l5le")
+
+[node name="_MeshInstance3D_17918" type="MeshInstance3D" parent="SkidMarks" unique_id=58009308]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_wsy5u")
+
+[node name="_MeshInstance3D_17919" type="MeshInstance3D" parent="SkidMarks" unique_id=1412581100]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_t0i2x")
+
+[node name="_MeshInstance3D_17920" type="MeshInstance3D" parent="SkidMarks" unique_id=302491300]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_pupm4")
+
+[node name="_MeshInstance3D_17921" type="MeshInstance3D" parent="SkidMarks" unique_id=1293917106]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_nidgq")
+
+[node name="_MeshInstance3D_17922" type="MeshInstance3D" parent="SkidMarks" unique_id=773179098]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cdei6")
+
+[node name="_MeshInstance3D_17923" type="MeshInstance3D" parent="SkidMarks" unique_id=564079260]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1v5m2")
+
+[node name="_MeshInstance3D_17924" type="MeshInstance3D" parent="SkidMarks" unique_id=961115577]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mfs0s")
+
+[node name="_MeshInstance3D_17925" type="MeshInstance3D" parent="SkidMarks" unique_id=779589442]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_o2nh0")
+
+[node name="_MeshInstance3D_17926" type="MeshInstance3D" parent="SkidMarks" unique_id=700335008]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_5uyhv")
+
+[node name="_MeshInstance3D_17927" type="MeshInstance3D" parent="SkidMarks" unique_id=123874694]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_h21i3")
+
+[node name="_MeshInstance3D_17928" type="MeshInstance3D" parent="SkidMarks" unique_id=263939671]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_lcqyn")
+
+[node name="_MeshInstance3D_17929" type="MeshInstance3D" parent="SkidMarks" unique_id=697076623]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tq883")
+
+[node name="_MeshInstance3D_17930" type="MeshInstance3D" parent="SkidMarks" unique_id=1715443386]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ljhlw")
+
+[node name="_MeshInstance3D_17931" type="MeshInstance3D" parent="SkidMarks" unique_id=242433546]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_atdmj")
+
+[node name="_MeshInstance3D_17932" type="MeshInstance3D" parent="SkidMarks" unique_id=292127483]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_u16ai")
+
+[node name="_MeshInstance3D_17933" type="MeshInstance3D" parent="SkidMarks" unique_id=51497942]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_05nbw")
+
+[node name="_MeshInstance3D_17934" type="MeshInstance3D" parent="SkidMarks" unique_id=1650971541]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3ke4g")
+
+[node name="_MeshInstance3D_17935" type="MeshInstance3D" parent="SkidMarks" unique_id=745523542]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7ncas")
+
+[node name="_MeshInstance3D_17936" type="MeshInstance3D" parent="SkidMarks" unique_id=1857839662]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_c8fei")
+
+[node name="_MeshInstance3D_17937" type="MeshInstance3D" parent="SkidMarks" unique_id=595301070]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7j1f8")
+
+[node name="_MeshInstance3D_17938" type="MeshInstance3D" parent="SkidMarks" unique_id=856398823]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_a6fde")
+
+[node name="_MeshInstance3D_17939" type="MeshInstance3D" parent="SkidMarks" unique_id=944933820]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_cs7bd")
+
+[node name="_MeshInstance3D_17940" type="MeshInstance3D" parent="SkidMarks" unique_id=1506390367]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6y518")
+
+[node name="_MeshInstance3D_17941" type="MeshInstance3D" parent="SkidMarks" unique_id=661733010]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_n7u48")
+
+[node name="_MeshInstance3D_17942" type="MeshInstance3D" parent="SkidMarks" unique_id=1638638608]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_u2oq1")
+
+[node name="_MeshInstance3D_17943" type="MeshInstance3D" parent="SkidMarks" unique_id=1625069991]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_jamj3")
+
+[node name="_MeshInstance3D_17944" type="MeshInstance3D" parent="SkidMarks" unique_id=141932853]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sgglv")
+
+[node name="_MeshInstance3D_17945" type="MeshInstance3D" parent="SkidMarks" unique_id=1496393521]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ih8u8")
+
+[node name="_MeshInstance3D_17946" type="MeshInstance3D" parent="SkidMarks" unique_id=775255473]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gd00h")
+
+[node name="_MeshInstance3D_17947" type="MeshInstance3D" parent="SkidMarks" unique_id=1850474591]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_320vp")
+
+[node name="_MeshInstance3D_17948" type="MeshInstance3D" parent="SkidMarks" unique_id=1479165059]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ehqo8")
+
+[node name="_MeshInstance3D_17949" type="MeshInstance3D" parent="SkidMarks" unique_id=1432066015]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_yhtf7")
+
+[node name="_MeshInstance3D_17950" type="MeshInstance3D" parent="SkidMarks" unique_id=2043874184]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_aqly5")
+
+[node name="_MeshInstance3D_17951" type="MeshInstance3D" parent="SkidMarks" unique_id=1197891805]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_mlx75")
+
+[node name="_MeshInstance3D_17952" type="MeshInstance3D" parent="SkidMarks" unique_id=742474346]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gro76")
+
+[node name="_MeshInstance3D_17953" type="MeshInstance3D" parent="SkidMarks" unique_id=1592373971]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_ar6i6")
+
+[node name="_MeshInstance3D_17954" type="MeshInstance3D" parent="SkidMarks" unique_id=1304271335]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_el4ux")
+
+[node name="_MeshInstance3D_17955" type="MeshInstance3D" parent="SkidMarks" unique_id=1771430894]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_2bmj5")
+
+[node name="_MeshInstance3D_17956" type="MeshInstance3D" parent="SkidMarks" unique_id=1641926988]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_8w2b6")
+
+[node name="_MeshInstance3D_17957" type="MeshInstance3D" parent="SkidMarks" unique_id=1206245375]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_idnhm")
+
+[node name="_MeshInstance3D_17958" type="MeshInstance3D" parent="SkidMarks" unique_id=1100988248]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_gk76j")
+
+[node name="_MeshInstance3D_17959" type="MeshInstance3D" parent="SkidMarks" unique_id=1362031920]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_q7d5e")
+
+[node name="_MeshInstance3D_17960" type="MeshInstance3D" parent="SkidMarks" unique_id=1145607126]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1ybdn")
+
+[node name="_MeshInstance3D_17961" type="MeshInstance3D" parent="SkidMarks" unique_id=1988768742]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_a1g1j")
+
+[node name="_MeshInstance3D_17962" type="MeshInstance3D" parent="SkidMarks" unique_id=607159477]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fdbmu")
+
+[node name="_MeshInstance3D_17963" type="MeshInstance3D" parent="SkidMarks" unique_id=1674405385]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_58su3")
+
+[node name="_MeshInstance3D_17964" type="MeshInstance3D" parent="SkidMarks" unique_id=1973068444]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_6hftj")
+
+[node name="_MeshInstance3D_17965" type="MeshInstance3D" parent="SkidMarks" unique_id=1216883337]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_r01bn")
+
+[node name="_MeshInstance3D_17966" type="MeshInstance3D" parent="SkidMarks" unique_id=279328898]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_45msy")
+
+[node name="_MeshInstance3D_17967" type="MeshInstance3D" parent="SkidMarks" unique_id=1097232650]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_3hchm")
+
+[node name="_MeshInstance3D_17968" type="MeshInstance3D" parent="SkidMarks" unique_id=65538122]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_siwr1")
+
+[node name="_MeshInstance3D_17969" type="MeshInstance3D" parent="SkidMarks" unique_id=1258357336]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_wi177")
+
+[node name="_MeshInstance3D_17970" type="MeshInstance3D" parent="SkidMarks" unique_id=1796730686]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_vlhs5")
+
+[node name="_MeshInstance3D_17971" type="MeshInstance3D" parent="SkidMarks" unique_id=1136438653]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_rgpwq")
+
+[node name="_MeshInstance3D_17972" type="MeshInstance3D" parent="SkidMarks" unique_id=1530320934]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_addto")
+
+[node name="_MeshInstance3D_17973" type="MeshInstance3D" parent="SkidMarks" unique_id=357013678]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kqxx0")
+
+[node name="_MeshInstance3D_17974" type="MeshInstance3D" parent="SkidMarks" unique_id=2033106379]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_s2kbk")
+
+[node name="_MeshInstance3D_17975" type="MeshInstance3D" parent="SkidMarks" unique_id=415275211]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_l42u3")
+
+[node name="_MeshInstance3D_17976" type="MeshInstance3D" parent="SkidMarks" unique_id=38188541]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_sg0c6")
+
+[node name="_MeshInstance3D_17977" type="MeshInstance3D" parent="SkidMarks" unique_id=929618818]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_b8aw7")
+
+[node name="_MeshInstance3D_17978" type="MeshInstance3D" parent="SkidMarks" unique_id=1368575103]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_tw3bc")
+
+[node name="_MeshInstance3D_17979" type="MeshInstance3D" parent="SkidMarks" unique_id=1068808983]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_v5jmp")
+
+[node name="_MeshInstance3D_17980" type="MeshInstance3D" parent="SkidMarks" unique_id=996428685]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hnjnv")
+
+[node name="_MeshInstance3D_17981" type="MeshInstance3D" parent="SkidMarks" unique_id=926207516]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_00wor")
+
+[node name="_MeshInstance3D_17982" type="MeshInstance3D" parent="SkidMarks" unique_id=2005929232]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_846mt")
+
+[node name="_MeshInstance3D_17983" type="MeshInstance3D" parent="SkidMarks" unique_id=383242178]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_y0trn")
+
+[node name="_MeshInstance3D_17984" type="MeshInstance3D" parent="SkidMarks" unique_id=2132641421]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_suclf")
+
+[node name="_MeshInstance3D_17985" type="MeshInstance3D" parent="SkidMarks" unique_id=1007954723]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kv7hl")
+
+[node name="_MeshInstance3D_17986" type="MeshInstance3D" parent="SkidMarks" unique_id=255270413]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_7gmpu")
+
+[node name="_MeshInstance3D_17987" type="MeshInstance3D" parent="SkidMarks" unique_id=1871369575]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_xefs0")
+
+[node name="_MeshInstance3D_17988" type="MeshInstance3D" parent="SkidMarks" unique_id=801209296]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_of2gc")
+
+[node name="_MeshInstance3D_17989" type="MeshInstance3D" parent="SkidMarks" unique_id=2065059972]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1eyj1")
+
+[node name="_MeshInstance3D_17990" type="MeshInstance3D" parent="SkidMarks" unique_id=504435831]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_dhy7w")
+
+[node name="_MeshInstance3D_17991" type="MeshInstance3D" parent="SkidMarks" unique_id=1281745250]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oy8t8")
+
+[node name="_MeshInstance3D_17992" type="MeshInstance3D" parent="SkidMarks" unique_id=860309824]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_fp7gp")
+
+[node name="_MeshInstance3D_17993" type="MeshInstance3D" parent="SkidMarks" unique_id=1555835380]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_1ngea")
+
+[node name="_MeshInstance3D_17994" type="MeshInstance3D" parent="SkidMarks" unique_id=1187914728]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_4eexv")
+
+[node name="_MeshInstance3D_17995" type="MeshInstance3D" parent="SkidMarks" unique_id=61023644]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_uiea8")
+
+[node name="_MeshInstance3D_17996" type="MeshInstance3D" parent="SkidMarks" unique_id=836636691]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_t65ij")
+
+[node name="_MeshInstance3D_17997" type="MeshInstance3D" parent="SkidMarks" unique_id=658044526]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_kke8s")
+
+[node name="_MeshInstance3D_17998" type="MeshInstance3D" parent="SkidMarks" unique_id=1864254788]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_aiv32")
+
+[node name="_MeshInstance3D_17999" type="MeshInstance3D" parent="SkidMarks" unique_id=1714585421]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_euhvf")
+
+[node name="_MeshInstance3D_18000" type="MeshInstance3D" parent="SkidMarks" unique_id=914186230]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_oeejr")
+
+[node name="_MeshInstance3D_18001" type="MeshInstance3D" parent="SkidMarks" unique_id=1526927066]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_suj1d")
+
+[node name="_MeshInstance3D_18002" type="MeshInstance3D" parent="SkidMarks" unique_id=1895169643]
+material_override = SubResource("StandardMaterial3D_52eet")
+cast_shadow = 0
+mesh = SubResource("ImmediateMesh_hhh3q")

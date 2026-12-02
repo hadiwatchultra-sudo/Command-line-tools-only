@@ -1,0 +1,7 @@
+{
+  "addons": [
+    "addons/flockbay_editor",
+    "addons/flockbay_rooms"
+  ],
+  "schemaVersion": "flockbay.appAddons.v1"
+}

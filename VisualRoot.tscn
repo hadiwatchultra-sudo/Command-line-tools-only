@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://addons/flockbay_rooms/Groupe_2(Ghoori3d.ir).glb" id="1_r0e0p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_r0e0p"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_imr25"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8k5kb"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xwjyq"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.3
+radial_segments = 16
+
+[node name="VisualRoot" type="Node3D" unique_id=1790858672]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -1.5, 0)
+
+[node name="Peugeot206" parent="." unique_id=1521184540 instance=ExtResource("1_r0e0p")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Wheel_0" type="Node3D" parent="." unique_id=424249365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, -0.34362113, -1.38)
+
+[node name="RollPivot" type="Node3D" parent="Wheel_0" unique_id=1882005365]
+transform = Transform3D(1, 0, 0, 0, -0.24217564, -0.9702324, 0, 0.9702324, -0.24217564, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wheel_0/RollPivot" unique_id=1179506799]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_r0e0p")
+
+[node name="Wheel_1" type="Node3D" parent="." unique_id=847368010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, -0.49147123, -1.38)
+
+[node name="RollPivot" type="Node3D" parent="Wheel_1" unique_id=1183907650]
+transform = Transform3D(1, 0, 0, 0, -0.24217564, -0.9702324, 0, 0.9702324, -0.24217564, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wheel_1/RollPivot" unique_id=1844026451]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_imr25")
+
+[node name="Wheel_2" type="Node3D" parent="." unique_id=115299142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, -0.49880463, 1.38)
+
+[node name="RollPivot" type="Node3D" parent="Wheel_2" unique_id=11830125]
+transform = Transform3D(1, 0, 0, 0, -0.24217564, -0.9702324, 0, 0.9702324, -0.24217564, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wheel_2/RollPivot" unique_id=120344688]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_8k5kb")
+
+[node name="Wheel_3" type="Node3D" parent="." unique_id=555713585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, -0.3561275, 1.38)
+
+[node name="RollPivot" type="Node3D" parent="Wheel_3" unique_id=1356381100]
+transform = Transform3D(1, 0, 0, 0, -0.24217564, -0.9702324, 0, 0.9702324, -0.24217564, 0, 0, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Wheel_3/RollPivot" unique_id=498678834]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+visible = false
+mesh = SubResource("CylinderMesh_xwjyq")

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bglrf0xybfkds"]
+
+[ext_resource type="Script" uid="uid://dwvkmflv61mp3" path="res://CustomizationMenu.gd" id="1_hil88"]
+
+[node name="Control" type="Control" unique_id=1971793852]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hil88")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1414560719]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button" parent="." unique_id=943730726]
+layout_mode = 0
+offset_left = 102.0
+offset_top = 3.0
+offset_right = 206.0
+offset_bottom = 34.0
+theme_override_colors/font_color = Color(0, 0.46270806, 0.8665714, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0.01899998, 0.01899998, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 0, 0, 1)
+theme_override_colors/icon_focus_color = Color(0, 0, 0, 1)
+text = "بازگشت🔙"
+
+[node name="CustomizationOptions" type="VBoxContainer" parent="." unique_id=804948890]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CarColorPicker" type="ColorPickerButton" parent="CustomizationOptions" unique_id=850618908]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.25, 1, 1)
+text = "رنگ"
+color = Color(1, 1, 1, 1)
+
+[node name="Label" type="Label" parent="CustomizationOptions" unique_id=133860624]
+layout_mode = 2
+text = "رنگ بدنه ماشین"

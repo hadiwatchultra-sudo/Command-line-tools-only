@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://5a66jrwxn2n1"]
+
+[ext_resource type="Script" uid="uid://x1njnmk350r0" path="res://SettingsMenu.gd" id="1_svoao"]
+[ext_resource type="FontFile" uid="uid://c2hbkx4hht4lx" path="res://stage_generated/figtree.woff2" id="2_jttlj"]
+
+[node name="Control" type="Control" unique_id=142277600]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=817406216]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="SettingsMenu" type="VBoxContainer" parent="." unique_id=823975037]
+layout_mode = 0
+offset_right = 244.0
+offset_bottom = 95.0
+script = ExtResource("1_svoao")
+
+[node name="ColorRect" type="ColorRect" parent="SettingsMenu" unique_id=811602272]
+layout_mode = 2
+offset_transform_position = Vector2(11, 11)
+offset_transform_position_ratio = Vector2(11, 11)
+localize_numeral_system = false
+layout_direction = 4
+color = Color(0, 0, 0, 1)
+
+[node name="BackButton" type="Button" parent="SettingsMenu" unique_id=636037921]
+layout_mode = 2
+text = "🔙بازگشت"
+
+[node name="VolumeSlider" type="HSlider" parent="SettingsMenu" unique_id=841993540]
+layout_mode = 2
+value = 100.0
+
+[node name="Label" type="Label" parent="SettingsMenu" unique_id=1110923178]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jttlj")
+text = "صدای ماشین"
+
+[node name="MenuMusicSlider" type="HSlider" parent="SettingsMenu" unique_id=970484322]
+layout_mode = 2
+value = 100.0
+
+[node name="Label2" type="Label" parent="SettingsMenu" unique_id=480786387]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jttlj")
+text = "صدای منو"
+
+[node name="GraphicsOption" type="OptionButton" parent="SettingsMenu" unique_id=360254929]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.35199988, 0.88, 1)
+theme_override_colors/font_outline_color = Color(18.892157, 4.8239684, 0, 0)
+item_count = 1
+popup/item_0/id = 0
+
+[node name="Label3" type="Label" parent="SettingsMenu" unique_id=470200132]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_jttlj")
+text = "گرافیک بازی"
+
+[connection signal="pressed" from="SettingsMenu/BackButton" to="SettingsMenu" method="_on_back_button_pressed"]
+[connection signal="value_changed" from="SettingsMenu/VolumeSlider" to="SettingsMenu" method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="SettingsMenu/MenuMusicSlider" to="SettingsMenu" method="_on_menu_music_slider_value_changed"]
+[connection signal="item_selected" from="SettingsMenu/GraphicsOption" to="SettingsMenu" method="_on_graphics_option_item_selected"]

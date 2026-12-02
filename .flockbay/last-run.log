@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.mono.official.ed1daf0bf - https://godotengine.org
+ERROR: D3D12CreateDevice failed with error 0x887a0004.
+   at: _initialize_device (drivers/d3d12/rendering_device_driver_d3d12.cpp:6025)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: initialize (drivers/d3d12/rendering_device_driver_d3d12.cpp:6399)
+ERROR: Failed to initialize driver for device.
+   at: initialize (servers/rendering/rendering_device.cpp:8376)
+Vulkan 1.3.215 - Forward+ - Using Device #0: Intel - Intel(R) UHD Graphics 630
+WARNING: Your video card drivers seem not to support Direct3D 12, switching to Vulkan.
+   at: DisplayServerWindows (platform/windows/display_server_windows.cpp:8108)
+
+Flockbay Play: this run renders 969x545 in the 969x760 Game screen; vsync on.
+Flockbay Play: the game asked for MOUSE_MODE_CAPTURED before the creator clicked into it. Play keeps the cursor free until they do, so Input.mouse_mode reads MOUSE_MODE_VISIBLE until then, and mouse look that turns only while the mouse is captured does not turn for flockbay_game_input in this run.
+INTERACTIVE_PROPS_BUILD 28 / 28
+WORLD_GENERATED { "generation": 1, "seed": -146345, "chunks": 36, "road_points": 219, "roads": 5, "buildable_plots": 4, "parkour_plots": 4, "houses": 64, "decorations": 1300, "trees": 900, "rocks": 400, "high_places": 6, "interactive_props": 28, "world_size": 1152.0 }
+ERROR: Function blocked during in/out signal. Use set_deferred("monitoring", true/false).
+   at: set_monitoring (scene/3d/physics/area_3d.cpp:382)
+   GDScript backtrace (most recent call first):
+       [0] trigger_fall (res://scripts/interactive_obstacle.gd:101)
+       [1] _on_fall_trigger_entered (res://scripts/interactive_obstacle.gd:333)
+ERROR: Function blocked during in/out signal. Use set_deferred("monitorable", true/false).
+   at: set_monitorable (scene/3d/physics/area_3d.cpp:538)
+   GDScript backtrace (most recent call first):
+       [0] trigger_fall (res://scripts/interactive_obstacle.gd:102)
+       [1] _on_fall_trigger_entered (res://scripts/interactive_obstacle.gd:333)
+flockbay-run-end exit=unknown reason=stopped asked_by=app

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dd4em13pjhi1x"]
+
+[ext_resource type="PackedScene" uid="uid://b6xgu84wavi8u" path="res://addons/flockbay_rooms/Groupe_2(Ghoori3d.ir).glb" id="1_ph2um"]
+
+[node name="Innerscene 3D Viewer _ skp" unique_id=1521184540 instance=ExtResource("1_ph2um")]

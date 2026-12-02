@@ -1,0 +1,3 @@
+# Not imported: the builder, and plugin.gd for the title bar's Ship, load
+# these icons themselves. Godot only needs this file to exist; the words are
+# for the Mac resource lock, which refuses an empty file.

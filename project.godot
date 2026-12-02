@@ -1,0 +1,77 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="Open-World Driving"
+config/description="A seeded procedural world of terrain and roads to explore on foot, with a physics car you can get into."
+config/version="1.0.0"
+run/main_scene="uid://dfgk5mlpjraxs"
+config/features=PackedStringArray("4.7")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/stretch_mode=0
+boot_splash/image="res://stage_generated/flockbay_splash.png"
+config/icon="res://icon.svg"
+run/quit_on_go_back=false
+
+[autoload]
+
+StageDirectorCodeApply="*res://stage_generated/flockbay_director_code_apply.tscn"
+StagePlayView="*res://stage_generated/flockbay_play_view.tscn"
+StagePlayShell="*res://stage_generated/flockbay_play_shell.gd"
+StagePlayAgent="*res://stage_generated/flockbay_play_agent.gd"
+StagePreviewSurface="*res://stage_generated/flockbay_preview_surface.tscn"
+FlockbayRooms="*res://addons/flockbay_rooms/flockbay_rooms.gd"
+FlockbayThumbnail="*res://addons/flockbay_rooms/flockbay_thumbnail.gd"
+Global="*uid://c030l41y8bhbe"
+
+[debug]
+
+gdscript/warnings/directory_rules={
+"res://addons": 0,
+"res://stage_generated": 0
+}
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=4
+
+[dotnet]
+
+project/assembly_name="Open-World Driving"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/flockbay_editor/plugin.cfg", "res://addons/flockbay_editor/ship/plugin.cfg")
+
+[filesystem]
+
+import/blender/enabled=false
+
+[flockbay]
+
+rooms/friends_can_join=false
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+scaling_3d/scale=2.0

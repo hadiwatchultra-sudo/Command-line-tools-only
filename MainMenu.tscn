@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://dfgk5mlpjraxs"]
+
+[ext_resource type="Script" uid="uid://dd5re248gmcsl" path="res://main_menu.gd" id="1_eiy7p"]
+[ext_resource type="FontFile" uid="uid://c2hbkx4hht4lx" path="res://stage_generated/figtree.woff2" id="2_h7a2f"]
+[ext_resource type="Texture2D" uid="uid://cqupirbuyteny" path="res://addons/flockbay_rooms/Screenshot (317).png" id="3_h7a2f"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h7a2f"]
+
+[node name="MainMenu" type="Control" unique_id=1102862288]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eiy7p")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=416948480]
+layout_mode = 0
+offset_right = 1278.0
+offset_bottom = 726.0
+color = Color(0, 0, 0, 1)
+
+[node name="Button" type="Button" parent="." unique_id=1427490942]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72300005
+anchor_top = 0.882
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.5599365
+offset_top = -0.040039063
+offset_right = -38.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.01666689, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_h7a2f")
+text = "شروع بازی🎮"
+
+[node name="GarageButton" type="Button" parent="." unique_id=1447507335]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.57100004
+anchor_top = 0.851
+anchor_right = 0.74500006
+anchor_bottom = 1.0
+offset_left = 0.11993408
+offset_top = 0.27996826
+offset_right = -0.60009766
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0.53, 0.04416662, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_h7a2f")
+text = "گاراژ🚘"
+
+[node name="SettingsButton" type="Button" parent="." unique_id=786775972]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.34500003
+anchor_top = 0.878
+anchor_right = 0.57000005
+anchor_bottom = 1.0
+offset_left = 0.39996338
+offset_top = -0.16003418
+offset_right = 0.39990234
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.9666667, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0, 0, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_h7a2f")
+text = "تنظیمات ⚙️"
+
+[node name="ExitButton" type="Button" parent="." unique_id=306562013]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.178
+anchor_top = 0.86
+anchor_right = 0.342
+anchor_bottom = 1.0
+offset_left = -39.839996
+offset_top = 11.799988
+offset_right = 22.23999
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.38666686, 0, 0.8, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxTexture_h7a2f")
+text = "شخصی سازی🔧"
+
+[node name="ExitButton2" type="Button" parent="." unique_id=1415392772]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.83900005
+anchor_right = 0.15900001
+anchor_bottom = 1.0
+offset_left = 37.0
+offset_top = 26.919983
+offset_right = 0.47998047
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0.016666412, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.8807883, 0.05856809, 0.59771353, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxTexture_h7a2f")
+text = "خروج🔌"
+
+[node name="GarageMenu" type="Panel" parent="." unique_id=1586351488]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 804.0
+offset_bottom = 504.0
+
+[node name="CarList" type="VBoxContainer" parent="GarageMenu" unique_id=561064004]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Peugeot405Button" type="Button" parent="GarageMenu/CarList" unique_id=686819948]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.88, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38000008, 0, 0.95, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.4333334, 0, 1, 1)
+theme_override_fonts/font = ExtResource("2_h7a2f")
+theme_override_font_sizes/font_size = 30
+text = "پژو405 SLX"
+
+[node name="Peugeot206Button" type="Button" parent="GarageMenu/CarList" unique_id=635665100]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.87, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.65445626, 0.11020049, 1.9749014, 1)
+theme_override_fonts/font = ExtResource("2_h7a2f")
+theme_override_font_sizes/font_size = 30
+text = "پژو206"
+
+[node name="PrideButton" type="Button" parent="GarageMenu/CarList" unique_id=1920538860]
+layout_mode = 2
+theme_override_colors/font_color = Color(1.224127, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.58583343, 0, 0.95, 1)
+theme_override_fonts/font = ExtResource("2_h7a2f")
+theme_override_font_sizes/font_size = 30
+text = "پراید
+"
+
+[node name="CarPreview" type="TextureRect" parent="GarageMenu" unique_id=1121384699]
+layout_mode = 0
+offset_left = 141.0
+offset_top = -6.0
+offset_right = 1078.0
+offset_bottom = 632.0
+texture = ExtResource("3_h7a2f")
+stretch_mode = 5
+
+[connection signal="pressed" from="Button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="GarageButton" to="." method="_on_garage_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="GarageMenu/CarList/Peugeot405Button" to="." method="_on_peugeot_405_button_pressed"]
+[connection signal="pressed" from="GarageMenu/CarList/Peugeot206Button" to="." method="_on_peugeot_206_button_pressed"]
+[connection signal="pressed" from="GarageMenu/CarList/PrideButton" to="." method="_on_pride_button_pressed"]

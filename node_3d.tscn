@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b8t4jfdn3lvlm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fmb7b"]
+
+[node name="Node3D" type="RigidBody3D" unique_id=1714075535]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=935316365]
+shape = SubResource("BoxShape3D_fmb7b")
