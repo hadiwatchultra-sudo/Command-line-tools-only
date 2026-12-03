@@ -25,7 +25,7 @@ jobs:
 
       - name: Install Android packages
         run: |
-          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.1" "ndk;28.1.13356709" "cmake;3.10.2.4988404"
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.1"
 
       - name: Setup Godot
         uses: chickensoft-games/setup-godot@v2
@@ -34,14 +34,17 @@ jobs:
           include-templates: true
           use-dotnet: false
 
-      - name: Disable Flockbay Rooms
-        run: sed -i '/^FlockbayRooms=/d' project.godot
+      - name: Disable unsupported extensions
+        run: |
+          sed -i '/^FlockbayRooms=/d' project.godot
+          sed -i '/^FlockbayThumbnail=/d' project.godot
+          find addons stage_generated -name "*.gdextension" -delete 2>/dev/null || true
 
       - name: Import project
         run: godot --headless --editor --path . --quit
 
       - name: Export APK
-        run: godot --headless --path . --export-release "Android" game.apk
+        run: godot --headless --path . --export-debug "Android" game.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
