@@ -153,7 +153,7 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 		if button != null:
 			_press_touch_button(event.index, button)
 			return true
-		if not _driving and _joystick_touch < 0 and event.position.x < size.x * 0.46 and event.position.y > size.y * 0.28:
+		if not _driving and _joystick_touch < 0 and event.position.x > size.x * 0.54 and event.position.y > size.y * 0.28:
 			_joystick_touch = event.index
 			_joystick_origin = Vector2(
 				clamp(event.position.x, JOYSTICK_RADIUS + 24.0, size.x * 0.42),
@@ -401,6 +401,6 @@ func _reset_joystick_origin() -> void:
 	if size.x <= 1.0 or size.y <= 1.0:
 		return
 	_joystick_origin = Vector2(
-		clamp(size.x * 0.13, 112.0, 168.0),
+		clamp(size.x * 0.87, size.x * 0.58, size.x - 112.0),
 		size.y - clamp(size.y * 0.20, 112.0, 152.0)
 	)
