@@ -47,7 +47,7 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_available = OS.has_feature("mobile") or bool(ProjectSettings.get_setting("debug/mobile/force_touch_controls", false))
+	_available = true
 	_build_buttons()
 	_reset_joystick_origin()
 	set_gameplay_active(false)

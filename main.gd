@@ -1,9 +1,16 @@
 
 extends Node3D
+const MobileControlsScript = preload("res://scripts/mobile_controls.gd")
 
 func _ready() -> void:
 	print("MAIN SCRIPT LOADED")
+	var mobile_layer = CanvasLayer.new()
+	mobile_layer.name = "MobileControlsLayer"
+	add_child(mobile_layer)
 
+	var mobile_controls = MobileControlsScript.new()
+	mobile_layer.add_child(mobile_controls)
+	mobile_controls.set_gameplay_active(true)
 	await get_tree().create_timer(3.0).timeout
 
 	# Engine Sound

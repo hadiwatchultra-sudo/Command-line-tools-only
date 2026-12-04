@@ -3,9 +3,3 @@
 [ext_resource type="PackedScene" uid="uid://b6xgu84wavi8u" path="res://addons/flockbay_rooms/Groupe_2(Ghoori3d.ir).glb" id="1_e72u7"]
 
 [node name="Innerscene 3D Viewer _ skp" unique_id=1521184540 instance=ExtResource("1_e72u7")]
-
-[node name="Headlight405" type="SpotLight3D" parent="." index="1" unique_id=472406073]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.9, 0.8, 0.19)
-light_energy = 10.0
-spot_range = 40.0
-spot_angle = 50.0

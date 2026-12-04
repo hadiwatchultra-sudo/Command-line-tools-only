@@ -68,6 +68,37 @@ import/blender/enabled=false
 
 rooms/friends_can_join=false
 
+[input]
+
+mobile_up={
+"deadzone": 0.2,
+"events": []
+}
+mobile_down={
+"deadzone": 0.2,
+"events": []
+}
+mobile_right={
+"deadzone": 0.2,
+"events": []
+}
+mobile_gas={
+"deadzone": 0.2,
+"events": []
+}
+mobile_brake={
+"deadzone": 0.2,
+"events": []
+}
+mobile_handbrake={
+"deadzone": 0.2,
+"events": []
+}
+mobile_enter_exit={
+"deadzone": 0.2,
+"events": []
+}
+
 [rendering]
 
 rendering_device/driver.windows="d3d12"
