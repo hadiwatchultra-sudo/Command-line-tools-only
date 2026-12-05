@@ -49,6 +49,7 @@ func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_available = true
 	_build_buttons()
+	print("VEHICLE BUTTONS: ", _vehicle_buttons.size())
 	_reset_joystick_origin()
 	set_gameplay_active(false)
 
@@ -58,16 +59,31 @@ func _notification(what: int) -> void:
 		_reset_joystick_origin()
 
 
+
+
 func _draw() -> void:
-	if not _available or not _gameplay_active or _driving:
+	if not _available or not _gameplay_active:
 		return
-	var outer_color: Color = Color(0.08, 0.14, 0.17, 0.54)
-	var edge_color: Color = Color(0.62, 0.95, 0.87, 0.62)
-	var thumb_color: Color = Color(0.38, 0.88, 0.78, 0.78)
+
+	if _driving:
+		var texture := load("res://addons/flockbay_rooms/sh-8.png") as Texture2D
+		if texture != null:
+			var wheel_size := Vector2(150.0, 150.0)
+			draw_set_transform(_joystick_origin, _joystick_value.x * 0.85, Vector2.ONE)
+			draw_texture_rect(texture, Rect2(-wheel_size / 2.0, wheel_size), false)
+			draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+		return
+
+	var outer_color := Color(0.08, 0.14, 0.17, 0.54)
+	var edge_color := Color(0.62, 0.95, 0.87, 0.62)
+	var thumb_color := Color(0.38, 0.88, 0.78, 0.78)
+
 	draw_circle(_joystick_origin, JOYSTICK_RADIUS, outer_color)
 	draw_arc(_joystick_origin, JOYSTICK_RADIUS, 0.0, TAU, 48, edge_color, 3.0, true)
 	draw_circle(_joystick_origin + _joystick_value * JOYSTICK_RADIUS, 32.0, thumb_color)
 	draw_arc(_joystick_origin + _joystick_value * JOYSTICK_RADIUS, 32.0, 0.0, TAU, 32, Color.WHITE, 2.0, true)
+
+
 
 
 func _input(event: InputEvent) -> void:
@@ -85,6 +101,7 @@ func set_gameplay_active(value: bool) -> void:
 	var was_active: bool = _gameplay_active
 	_gameplay_active = value
 	visible = _available and value
+	print("CONTROL SIZE: ", size, " VISIBLE: ", visible)
 	set_process_input(visible)
 	if was_active and not value:
 		release_all_actions()
@@ -96,11 +113,13 @@ func set_driving(value: bool) -> void:
 		return
 	release_all_actions()
 	_driving = value
+	print("SET DRIVING CALLED: ", value)
 	_primary_button.text = "DRIFT" if value else "JUMP"
 	_interact_button.text = "EXIT" if value else "ENTER"
 	_sprint_button.visible = not value
 	for button: Button in _vehicle_buttons:
 		button.visible = value
+		print("BUTTON VISIBLE: ", _vehicle_buttons[0].visible)
 	if value:
 		_set_button_offsets(_primary_button, Vector4(-142.0, -266.0, -30.0, -166.0))
 		_set_button_offsets(_interact_button, Vector4(-266.0, -266.0, -154.0, -166.0))
@@ -153,15 +172,12 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 		if button != null:
 			_press_touch_button(event.index, button)
 			return true
-		if not _driving and _joystick_touch < 0 and event.position.x > size.x * 0.54 and event.position.y > size.y * 0.28:
+
+		if _joystick_touch < 0 and event.position.distance_to(_joystick_origin) <= JOYSTICK_RADIUS * 1.6:
 			_joystick_touch = event.index
-			_joystick_origin = Vector2(
-				clamp(event.position.x, JOYSTICK_RADIUS + 24.0, size.x * 0.42),
-				clamp(event.position.y, size.y * 0.48, size.y - JOYSTICK_RADIUS - 24.0)
-			)
 			_update_joystick(event.position)
 			return true
-		elif not _driving and _look_touch < 0 and event.position.x >= size.x * 0.38:
+		elif not _driving and _look_touch < 0 and event.position.x < size.x * 0.46:
 			_look_touch = event.index
 			return true
 	else:
@@ -251,12 +267,13 @@ func _update_joystick(touch_position: Vector2) -> void:
 func _apply_joystick_actions() -> void:
 	for action: StringName in MOVE_ACTIONS:
 		Input.action_release(action)
-	if _driving:
-		return
+
 	_press_with_strength(&"move_left", max(-_joystick_value.x, 0.0))
 	_press_with_strength(&"move_right", max(_joystick_value.x, 0.0))
-	_press_with_strength(&"move_forward", max(-_joystick_value.y, 0.0))
-	_press_with_strength(&"move_back", max(_joystick_value.y, 0.0))
+
+	if not _driving:
+		_press_with_strength(&"move_forward", max(-_joystick_value.y, 0.0))
+		_press_with_strength(&"move_back", max(_joystick_value.y, 0.0))
 
 
 func _press_with_strength(action: StringName, strength: float) -> void:
@@ -401,6 +418,6 @@ func _reset_joystick_origin() -> void:
 	if size.x <= 1.0 or size.y <= 1.0:
 		return
 	_joystick_origin = Vector2(
-		clamp(size.x * 0.87, size.x * 0.58, size.x - 112.0),
+		size.x * 0.87,
 		size.y - clamp(size.y * 0.20, 112.0, 152.0)
 	)

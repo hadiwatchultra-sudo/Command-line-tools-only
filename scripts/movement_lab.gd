@@ -334,6 +334,7 @@ func _toggle_vehicle() -> void:
 func _enter_vehicle() -> void:
 	_vehicle_transitioning = true
 	_driving = true
+	print("DRIVING MODE ON")
 	var entering_player: MovementPlayerController = _player
 	var entering_car: ArcadeCarController = _car
 	entering_player.set_active(false)
@@ -803,6 +804,7 @@ func _world_ui_is_open() -> bool:
 
 
 func _update_mobile_controls() -> void:
+	print("MOBILE DRIVING: ", _driving)
 	if _mobile_controls == null:
 		return
 	_mobile_controls.call("set_driving", _driving)
@@ -838,3 +840,5 @@ func _add_key_action(action_name: StringName, physical_keycode: Key) -> void:
 		var event: InputEventKey = InputEventKey.new()
 		event.physical_keycode = physical_keycode
 		InputMap.action_add_event(action_name, event)
+func set_driving(value: bool) -> void:
+	_driving = value
