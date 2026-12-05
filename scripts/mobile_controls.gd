@@ -4,6 +4,7 @@ extends Control
 signal look_dragged(relative: Vector2)
 signal menu_requested
 
+const STEERING_WHEEL_TEXTURE = preload("res://addons/flockbay_rooms/sh-8.png")
 const JOYSTICK_RADIUS: float = 82.0
 const MOVE_ACTIONS: Array[StringName] = [
 	&"move_left",
@@ -61,7 +62,7 @@ func _ready() -> void:
 func _build_wheel_display() -> void:
 	var wheel := TextureRect.new()
 	wheel.name = "SteeringWheel"
-	wheel.texture = load("res://addons/flockbay_rooms/sh-8.png") as Texture2D
+	wheel.texture = STEERING_WHEEL_TEXTURE
 	wheel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	wheel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	wheel.size = Vector2(240, 180)
