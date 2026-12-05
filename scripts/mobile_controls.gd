@@ -198,11 +198,15 @@ func release_all_actions() -> void:
 func _handle_touch(event: InputEventScreenTouch) -> bool:
 	if event.pressed:
 		if _driving and _wheel_touch < 0:
-			var wheel_center := Vector2(size.x - 125.0, size.y - 130.0)
-			if event.position.distance_to(wheel_center) <= 85.0:
+			var local_position := get_global_transform_with_canvas().affine_inverse() * event.position
+			var wheel_center := _wheel_display.position + _wheel_display.size / 2.0
+			var wheel_rect := Rect2(_wheel_display.position, _wheel_display.size)
+
+			if wheel_rect.has_point(local_position):
 				_wheel_touch = event.index
-				_wheel_last_angle = (event.position - wheel_center).angle()
+				_wheel_last_angle = (local_position - wheel_center).angle()
 				return true
+
 		var button: Button = _action_button_at(event.position)
 		if button != null:
 			_press_touch_button(event.index, button)
@@ -219,13 +223,15 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 		if event.index == _wheel_touch:
 			_wheel_touch = -1
 			_wheel_rotation = 0.0
+			_wheel_display.rotation = 0.0
 			Input.action_release(&"move_left")
 			Input.action_release(&"move_right")
-			queue_redraw()
 			return true
+
 		if _button_touches.has(event.index):
 			_release_touch_button(event.index, event.position)
 			return true
+
 		if event.index == _joystick_touch:
 			_joystick_touch = -1
 			_joystick_value = Vector2.ZERO
@@ -233,18 +239,27 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 			_reset_joystick_origin()
 			queue_redraw()
 			return true
+
 		if event.index == _look_touch:
 			_look_touch = -1
 			return true
+
 	return false
 
 
 func _handle_drag(event: InputEventScreenDrag) -> bool:
 	if event.index == _wheel_touch:
-		var wheel_center := Vector2(size.x - 125.0, size.y - 130.0)
-		var current_angle := (event.position - wheel_center).angle()
+		var local_position := get_global_transform_with_canvas().affine_inverse() * event.position
+		var wheel_center := _wheel_display.position + _wheel_display.size / 2.0
+		var current_angle := (local_position - wheel_center).angle()
 		var delta := angle_difference(_wheel_last_angle, current_angle)
-		_wheel_rotation = clamp(_wheel_rotation + delta, deg_to_rad(-120.0), deg_to_rad(120.0))
+
+		_wheel_rotation = clamp(
+			_wheel_rotation + delta,
+			deg_to_rad(-120.0),
+			deg_to_rad(120.0)
+		)
+
 		_wheel_display.rotation = _wheel_rotation
 		_wheel_last_angle = current_angle
 
@@ -256,7 +271,6 @@ func _handle_drag(event: InputEventScreenDrag) -> bool:
 		elif _wheel_rotation > 0.08:
 			Input.action_press(&"move_right", _wheel_rotation / deg_to_rad(120.0))
 
-		queue_redraw()
 		return true
 
 	if event.index == _joystick_touch:
@@ -265,8 +279,8 @@ func _handle_drag(event: InputEventScreenDrag) -> bool:
 	elif event.index == _look_touch:
 		look_dragged.emit(event.relative)
 		return true
-	return _button_touches.has(event.index)
 
+	return _button_touches.has(event.index)
 
 func _press_touch_button(touch_index: int, button: Button) -> void:
 	var action: StringName = _action_for_button(button)
@@ -277,8 +291,6 @@ func _press_touch_button(touch_index: int, button: Button) -> void:
 	button.set_pressed_no_signal(true)
 	if not action.is_empty():
 		Input.action_press(action)
-
-
 func _release_touch_button(touch_index: int, touch_position: Vector2) -> void:
 	var touch_state: Dictionary = _button_touches[touch_index] as Dictionary
 	var button: Button = touch_state["button"] as Button
