@@ -66,16 +66,16 @@ func _build_wheel_display() -> void:
 	wheel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	wheel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 
-	wheel.anchor_left = 0.0
+	wheel.anchor_left = 1.0
 	wheel.anchor_top = 1.0
-	wheel.anchor_right = 0.0
+	wheel.anchor_right = 1.0
 	wheel.anchor_bottom = 1.0
 
-	wheel.offset_left = 5.0
+	wheel.offset_left = -245.0
 	wheel.offset_top = -220.0
-	wheel.offset_right = 245.0
+	wheel.anchor_left = 1.0
+	wheel.offset_right = -5.0
 	wheel.offset_bottom = -40.0
-
 	wheel.pivot_offset = Vector2(120.0, 90.0)
 	wheel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	wheel.visible = false
@@ -198,7 +198,7 @@ func release_all_actions() -> void:
 func _handle_touch(event: InputEventScreenTouch) -> bool:
 	if event.pressed:
 		if _driving and _wheel_touch < 0:
-			var wheel_center := Vector2(125.0, size.y - 125.0)
+			var wheel_center := Vector2(size.x - 125.0, size.y - 130.0)
 			if event.position.distance_to(wheel_center) <= 85.0:
 				_wheel_touch = event.index
 				_wheel_last_angle = (event.position - wheel_center).angle()
@@ -241,7 +241,7 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 
 func _handle_drag(event: InputEventScreenDrag) -> bool:
 	if event.index == _wheel_touch:
-		var wheel_center := Vector2(125.0, size.y - 125.0)
+		var wheel_center := Vector2(size.x - 125.0, size.y - 130.0)
 		var current_angle := (event.position - wheel_center).angle()
 		var delta := angle_difference(_wheel_last_angle, current_angle)
 		_wheel_rotation = clamp(_wheel_rotation + delta, deg_to_rad(-120.0), deg_to_rad(120.0))
