@@ -65,11 +65,22 @@ func _build_wheel_display() -> void:
 	wheel.texture = STEERING_WHEEL_TEXTURE
 	wheel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	wheel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	wheel.size = Vector2(240, 180)
-	wheel.position = Vector2(5, size.y - 220)
-	wheel.pivot_offset = wheel.size / 2.0
+
+	wheel.anchor_left = 0.0
+	wheel.anchor_top = 1.0
+	wheel.anchor_right = 0.0
+	wheel.anchor_bottom = 1.0
+
+	wheel.offset_left = 5.0
+	wheel.offset_top = -220.0
+	wheel.offset_right = 245.0
+	wheel.offset_bottom = -40.0
+
+	wheel.pivot_offset = Vector2(120.0, 90.0)
 	wheel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	wheel.visible = false
+	wheel.z_index = 10
+
 	add_child(wheel)
 	_wheel_display = wheel
 func _notification(what: int) -> void:
