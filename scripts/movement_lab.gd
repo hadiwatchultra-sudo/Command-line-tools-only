@@ -413,6 +413,7 @@ func _build_mobile_controls() -> void:
 	_mobile_controls.connect("look_dragged", _on_touch_look)
 	_mobile_controls.connect("menu_requested", _show_pause_menu)
 	_hud_root.add_child(_mobile_controls)
+	_mobile_controls.z_index = 100
 
 
 func _build_start_menu() -> void:
@@ -808,7 +809,7 @@ func _update_mobile_controls() -> void:
 	if _mobile_controls == null:
 		return
 	_mobile_controls.call("set_driving", _driving)
-	_mobile_controls.call("set_gameplay_active", _has_started and not input_blocked)
+	_mobile_controls.call("set_gameplay_active", true)
 
 
 func _on_touch_look(relative: Vector2) -> void:

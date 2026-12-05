@@ -40,6 +40,10 @@ var _brake_button: Button
 var _steer_left_button: Button
 var _steer_right_button: Button
 var _vehicle_buttons: Array[Button] = []
+var _wheel_rotation: float = 0.0
+var _wheel_last_angle: float = 0.0
+var _wheel_touch: int = -1
+var _wheel_display: TextureRect
 
 
 func _ready() -> void:
@@ -49,14 +53,28 @@ func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_available = true
 	_build_buttons()
+	_build_wheel_display()
 	print("VEHICLE BUTTONS: ", _vehicle_buttons.size())
 	_reset_joystick_origin()
 	set_gameplay_active(false)
 
-
+func _build_wheel_display() -> void:
+	var wheel := TextureRect.new()
+	wheel.name = "SteeringWheel"
+	wheel.texture = load("res://addons/flockbay_rooms/sh-8.png") as Texture2D
+	wheel.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	wheel.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	wheel.size = Vector2(240, 180)
+	wheel.position = Vector2(5, size.y - 220)
+	wheel.pivot_offset = wheel.size / 2.0
+	wheel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	wheel.visible = false
+	add_child(wheel)
+	_wheel_display = wheel
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_RESIZED and _joystick_touch < 0:
 		_reset_joystick_origin()
+
 
 
 
@@ -66,12 +84,6 @@ func _draw() -> void:
 		return
 
 	if _driving:
-		var texture := load("res://addons/flockbay_rooms/sh-8.png") as Texture2D
-		if texture != null:
-			var wheel_size := Vector2(150.0, 150.0)
-			draw_set_transform(_joystick_origin, _joystick_value.x * 0.85, Vector2.ONE)
-			draw_texture_rect(texture, Rect2(-wheel_size / 2.0, wheel_size), false)
-			draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 		return
 
 	var outer_color := Color(0.08, 0.14, 0.17, 0.54)
@@ -82,6 +94,7 @@ func _draw() -> void:
 	draw_arc(_joystick_origin, JOYSTICK_RADIUS, 0.0, TAU, 48, edge_color, 3.0, true)
 	draw_circle(_joystick_origin + _joystick_value * JOYSTICK_RADIUS, 32.0, thumb_color)
 	draw_arc(_joystick_origin + _joystick_value * JOYSTICK_RADIUS, 32.0, 0.0, TAU, 32, Color.WHITE, 2.0, true)
+
 
 
 
@@ -113,14 +126,18 @@ func set_driving(value: bool) -> void:
 		return
 	release_all_actions()
 	_driving = value
+	_wheel_display.visible = value
 	print("SET DRIVING CALLED: ", value)
 	_primary_button.text = "DRIFT" if value else "JUMP"
 	_interact_button.text = "EXIT" if value else "ENTER"
 	_sprint_button.visible = not value
+	_primary_button.visible = not value
+	_interact_button.visible = true
 	for button: Button in _vehicle_buttons:
 		button.visible = value
 		print("BUTTON VISIBLE: ", _vehicle_buttons[0].visible)
 	if value:
+		_wheel_rotation = 0.0
 		_set_button_offsets(_primary_button, Vector4(-142.0, -266.0, -30.0, -166.0))
 		_set_button_offsets(_interact_button, Vector4(-266.0, -266.0, -154.0, -166.0))
 		_set_button_offsets(_camera_button, Vector4(-142.0, -360.0, -30.0, -282.0))
@@ -168,6 +185,12 @@ func release_all_actions() -> void:
 
 func _handle_touch(event: InputEventScreenTouch) -> bool:
 	if event.pressed:
+		if _driving and _wheel_touch < 0:
+			var wheel_center := Vector2(125.0, size.y - 125.0)
+			if event.position.distance_to(wheel_center) <= 85.0:
+				_wheel_touch = event.index
+				_wheel_last_angle = (event.position - wheel_center).angle()
+				return true
 		var button: Button = _action_button_at(event.position)
 		if button != null:
 			_press_touch_button(event.index, button)
@@ -181,6 +204,13 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 			_look_touch = event.index
 			return true
 	else:
+		if event.index == _wheel_touch:
+			_wheel_touch = -1
+			_wheel_rotation = 0.0
+			Input.action_release(&"move_left")
+			Input.action_release(&"move_right")
+			queue_redraw()
+			return true
 		if _button_touches.has(event.index):
 			_release_touch_button(event.index, event.position)
 			return true
@@ -198,6 +228,25 @@ func _handle_touch(event: InputEventScreenTouch) -> bool:
 
 
 func _handle_drag(event: InputEventScreenDrag) -> bool:
+	if event.index == _wheel_touch:
+		var wheel_center := Vector2(125.0, size.y - 125.0)
+		var current_angle := (event.position - wheel_center).angle()
+		var delta := angle_difference(_wheel_last_angle, current_angle)
+		_wheel_rotation = clamp(_wheel_rotation + delta, deg_to_rad(-120.0), deg_to_rad(120.0))
+		_wheel_display.rotation = _wheel_rotation
+		_wheel_last_angle = current_angle
+
+		Input.action_release(&"move_left")
+		Input.action_release(&"move_right")
+
+		if _wheel_rotation < -0.08:
+			Input.action_press(&"move_left", abs(_wheel_rotation) / deg_to_rad(120.0))
+		elif _wheel_rotation > 0.08:
+			Input.action_press(&"move_right", _wheel_rotation / deg_to_rad(120.0))
+
+		queue_redraw()
+		return true
+
 	if event.index == _joystick_touch:
 		_update_joystick(event.position)
 		return true
@@ -302,11 +351,7 @@ func _build_buttons() -> void:
 	_connect_hold_action(_brake_button, &"move_back")
 	_gas_button = _add_left_action_button("Gas", "GAS", Vector4(154.0, -150.0, 266.0, -48.0))
 	_connect_hold_action(_gas_button, &"move_forward")
-	_steer_left_button = _add_action_button("SteerLeft", "LEFT", Vector4(-266.0, -150.0, -154.0, -48.0))
-	_connect_hold_action(_steer_left_button, &"move_left")
-	_steer_right_button = _add_action_button("SteerRight", "RIGHT", Vector4(-142.0, -150.0, -30.0, -48.0))
-	_connect_hold_action(_steer_right_button, &"move_right")
-	_vehicle_buttons.assign([_brake_button, _gas_button, _steer_left_button, _steer_right_button])
+	_vehicle_buttons.assign([_brake_button, _gas_button])
 	for button: Button in _vehicle_buttons:
 		button.visible = false
 

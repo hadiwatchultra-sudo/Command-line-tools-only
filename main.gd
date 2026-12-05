@@ -10,7 +10,7 @@ func _ready() -> void:
 
 	var mobile_controls = MobileControlsScript.new()
 	mobile_layer.add_child(mobile_controls)
-	mobile_controls.set_gameplay_active(true)
+	mobile_controls.set_gameplay_active(false)
 	await get_tree().create_timer(3.0).timeout
 
 	# Engine Sound
