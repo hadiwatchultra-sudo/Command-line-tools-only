@@ -5,6 +5,9 @@ signal look_dragged(relative: Vector2)
 signal menu_requested
 
 const STEERING_WHEEL_TEXTURE = preload("res://addons/flockbay_rooms/sh-8.png")
+const GAS_ICON = preload("res://vehicle_control_icons/vehicle_control_icons/gas.png")
+const BRAKE_ICON = preload("res://vehicle_control_icons/vehicle_control_icons/brake.png")
+const HANDBRAKE_ICON = preload("res://vehicle_control_icons/vehicle_control_icons/handbrake.png")
 const JOYSTICK_RADIUS: float = 82.0
 const MOVE_ACTIONS: Array[StringName] = [
 	&"move_left",
@@ -38,6 +41,7 @@ var _camera_button: Button
 var _reset_button: Button
 var _gas_button: Button
 var _brake_button: Button
+var _handbrake_button: Button
 var _steer_left_button: Button
 var _steer_right_button: Button
 var _vehicle_buttons: Array[Button] = []
@@ -321,6 +325,8 @@ func _action_for_button(button: Button) -> StringName:
 			return &"move_forward"
 		&"Brake":
 			return &"move_back"
+		&"Handbrake":
+			return &"drift"
 		&"SteerLeft":
 			return &"move_left"
 		&"SteerRight":
@@ -371,11 +377,22 @@ func _build_buttons() -> void:
 	_reset_button = _add_action_button("Reset", "RESET", Vector4(-126.0, -338.0, -30.0, -276.0))
 	_connect_hold_action(_reset_button, &"reset_actor")
 
-	_brake_button = _add_left_action_button("Brake", "BRAKE", Vector4(30.0, -150.0, 142.0, -48.0))
+	_brake_button = _add_left_action_button("Brake", "", Vector4(30.0, -150.0, 142.0, -48.0))
+	_brake_button.icon = BRAKE_ICON
+	_brake_button.expand_icon = true
 	_connect_hold_action(_brake_button, &"move_back")
-	_gas_button = _add_left_action_button("Gas", "GAS", Vector4(154.0, -150.0, 266.0, -48.0))
+
+	_gas_button = _add_left_action_button("Gas", "", Vector4(154.0, -150.0, 266.0, -48.0))
+	_gas_button.icon = GAS_ICON
+	_gas_button.expand_icon = true
 	_connect_hold_action(_gas_button, &"move_forward")
-	_vehicle_buttons.assign([_brake_button, _gas_button])
+
+	_handbrake_button = _add_left_action_button("Handbrake", "", Vector4(30.0, -270.0, 142.0, -168.0))
+	_handbrake_button.icon = HANDBRAKE_ICON
+	_handbrake_button.expand_icon = true
+	_connect_hold_action(_handbrake_button, &"drift")
+
+	_vehicle_buttons.assign([_brake_button, _gas_button, _handbrake_button])
 	for button: Button in _vehicle_buttons:
 		button.visible = false
 
