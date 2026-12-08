@@ -3,6 +3,7 @@ extends Node3D
 const MobileControlsScript = preload("res://scripts/mobile_controls.gd")
 
 func _ready() -> void:
+	print("PREVIOUS MENU: ", get_tree().get_meta("previous_menu", "NONE"))
 	print("MAIN SCRIPT LOADED")
 	var mobile_layer = CanvasLayer.new()
 	mobile_layer.name = "MobileControlsLayer"
@@ -93,3 +94,17 @@ func _ready() -> void:
 	car.queue_free()
 
 	print("NEW CAR: ", Global.selected_car)
+	if get_tree().get_meta("previous_menu", "") == "PauseMenu":
+		get_tree().remove_meta("previous_menu")
+
+	await get_tree().process_frame
+
+
+
+
+func _on_texture_button_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_main_menu_button_pressed() -> void:
+	pass # Replace with function body.

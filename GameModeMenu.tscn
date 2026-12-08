@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cx1o83vi4aw84"]
+
+[ext_resource type="Texture2D" uid="uid://b7dc5b386g2cb" path="res://مسابقه چندنفره زیر نور شهر (1).png" id="1_4mnqe"]
+[ext_resource type="Script" uid="uid://cmdlcjag5gc27" path="res://game_mode_menu.gd" id="1_qfnby"]
+[ext_resource type="Texture2D" uid="uid://drc5i0lk24owt" path="res://مسابقه تک_نفره زیر نورهای شهر (1).png" id="2_177vw"]
+
+[node name="GameModeMenu" type="Control" unique_id=249750866]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qfnby")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1710744858]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="SinglePlayerButton" type="TextureButton" parent="." unique_id=1404374865]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 80.0
+offset_top = -162.99998
+offset_right = 1752.0
+offset_bottom = 779.0
+grow_vertical = 2
+scale = Vector2(0.3, 0.3)
+button_mask = 0
+texture_normal = ExtResource("2_177vw")
+
+[node name="MultiplayerButton" type="TextureButton" parent="." unique_id=508663088]
+layout_mode = 0
+offset_left = 712.0
+offset_top = 198.0
+offset_right = 2384.0
+offset_bottom = 1139.0
+scale = Vector2(0.3, 0.3)
+texture_normal = ExtResource("1_4mnqe")
+
+[connection signal="pressed" from="SinglePlayerButton" to="." method="_on_single_player_button_pressed"]
+[connection signal="pressed" from="MultiplayerButton" to="." method="_on_multiplayer_button_pressed"]

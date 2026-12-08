@@ -7,6 +7,13 @@
 [ext_resource type="Script" uid="uid://b7fhpprgxh44n" path="res://scripts/movement_lab.gd" id="4_movement"]
 [ext_resource type="Script" uid="uid://s76gysw7vr7d" path="res://scripts/weather_system.gd" id="5_weather"]
 [ext_resource type="PackedScene" uid="uid://c0awvh4kld8a0" path="res://addons/flockbay_rooms/206(Ghoori3d.ir).glb" id="6_7mycd"]
+[ext_resource type="Script" uid="uid://df0esrxqwkpst" path="res://pause_menu.gd" id="8_ycdy4"]
+[ext_resource type="FontFile" uid="uid://c2hbkx4hht4lx" path="res://stage_generated/figtree.woff2" id="9_w48qg"]
+[ext_resource type="Texture2D" uid="uid://b8580ccqxdlmy" path="res://addons/flockbay_rooms/godotsteam/دکمه سبز ادامه بازی.png" id="10_vivmo"]
+[ext_resource type="Texture2D" uid="uid://bmrxik4g2d8pi" path="res://addons/flockbay_rooms/godotsteam/دکمه خروج به منوی اصلی.png" id="11_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://dukdpvwe0a7q6" path="res://addons/flockbay_rooms/godotsteam/دکمه تنظیمات بازی براق.png" id="12_yaehf"]
+[ext_resource type="Texture2D" uid="uid://dkragyi52a0u1" path="res://addons/flockbay_rooms/godotsteam/دکمه براق شروع دوباره.png" id="13_074og"]
+[ext_resource type="PackedScene" uid="uid://bowhmw0emwxj6" path="res://multiplayer_manager.tscn" id="14_w48qg"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_world"]
 sky_top_color = Color(0.12, 0.25, 0.37, 1)
@@ -81,3 +88,121 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2200, -0.725)
 environment = SubResource("Environment_r1udf")
 
 [node name="EngineSound" type="AudioStreamPlayer" parent="." unique_id=403802875]
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=391016784]
+process_mode = 3
+visible = false
+script = ExtResource("8_ycdy4")
+
+[node name="Background" type="ColorRect" parent="PauseMenu" unique_id=1547644313]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.7411765)
+metadata/_edit_use_anchors_ = true
+
+[node name="CenterContainer" type="CenterContainer" parent="PauseMenu/Background" unique_id=717151641]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = 3.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="PauseMenu/Background/CenterContainer" unique_id=1111191546]
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=783254261]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_colors/font_color = Color(0.99215686, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+theme_override_fonts/font = ExtResource("9_w48qg")
+theme_override_font_sizes/font_size = 16
+
+[node name="Resumeholder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=906281621]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/Resumeholder" unique_id=246367702]
+layout_mode = 0
+offset_left = -132.0
+offset_top = -285.0
+offset_right = 105.0
+offset_bottom = -164.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("10_vivmo")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MainMenuHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=492775824]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/MainMenuHolder" unique_id=867854715]
+layout_mode = 0
+offset_left = -213.0
+offset_top = 34.0
+offset_right = 193.0
+offset_bottom = 227.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("11_2cqfq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SettingsHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=1464402589]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/SettingsHolder" unique_id=1440868421]
+layout_mode = 0
+offset_left = -169.0
+offset_top = -87.0
+offset_right = 141.0
+offset_bottom = 34.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("12_yaehf")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RestartHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=423882330]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/RestartHolder" unique_id=1946502700]
+layout_mode = 0
+offset_left = -138.0
+offset_top = -211.0
+offset_right = 118.0
+offset_bottom = -90.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("13_074og")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MultiplayerManager" parent="." unique_id=941333753 instance=ExtResource("14_w48qg")]
+
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/ResumeButton" to="PauseMenu" method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/Resumeholder/TextureButton" to="PauseMenu" method="_on_texture_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/MainMenuHolder/TextureButton" to="PauseMenu" method="_on_texture_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/SettingsHolder/TextureButton" to="PauseMenu" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/RestartHolder/TextureButton" to="PauseMenu" method="_on_texture_button_pressed"]

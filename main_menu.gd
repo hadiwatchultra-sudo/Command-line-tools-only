@@ -42,6 +42,7 @@ func _ready() -> void:
 
 func _on_start_button_pressed() -> void:
 	Global.selected_car = selected_car
+	get_tree().remove_meta("previous_menu")
 	get_tree().change_scene_to_file("res://main.tscn")
 
 
@@ -65,6 +66,7 @@ func _on_pride_button_pressed() -> void:
 
 
 func _on_settings_button_pressed() -> void:
+	get_tree().set_meta("previous_menu", "MainMenu")
 	get_tree().change_scene_to_file("res://SettingsMenu.tscn")
 
 

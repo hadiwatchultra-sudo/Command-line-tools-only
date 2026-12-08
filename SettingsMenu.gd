@@ -1,5 +1,6 @@
 
 extends VBoxContainer
+var previous_menu = "MainMenu"
 
 const SAVE_PATH = "user://settings.cfg"
 
@@ -106,4 +107,9 @@ func _apply_graphics(index: int) -> void:
 
 
 func _on_back_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://MainMenu.tscn")
+	var previous = get_tree().get_meta("previous_menu", "MainMenu")
+
+	if previous == "PauseMenu":
+		get_tree().change_scene_to_file("res://main.tscn")
+	else:
+		get_tree().change_scene_to_file("res://MainMenu.tscn")

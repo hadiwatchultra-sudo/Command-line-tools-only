@@ -54,6 +54,7 @@ var _wheel_display: TextureRect
 func _ready() -> void:
 	name = "MobileControls"
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	menu_requested.connect(_open_pause_menu)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_available = true
@@ -62,6 +63,7 @@ func _ready() -> void:
 	print("VEHICLE BUTTONS: ", _vehicle_buttons.size())
 	_reset_joystick_origin()
 	set_gameplay_active(false)
+	
 
 func _build_wheel_display() -> void:
 	var wheel := TextureRect.new()
@@ -507,3 +509,9 @@ func _reset_joystick_origin() -> void:
 		size.x * 0.87,
 		size.y - clamp(size.y * 0.20, 112.0, 152.0)
 	)
+func _open_pause_menu() -> void:
+	var pause_menu = get_tree().current_scene.get_node_or_null("PauseMenu")
+	if pause_menu:
+		pause_menu.show()
+		get_tree().paused = true
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

@@ -5,6 +5,12 @@
 [ext_resource type="Script" uid="uid://tu627somqygy" path="res://scripts/free_fly_camera.gd" id="3_hcwhg"]
 [ext_resource type="Script" uid="uid://b7fhpprgxh44n" path="res://scripts/movement_lab.gd" id="4_5p1lm"]
 [ext_resource type="PackedScene" uid="uid://dom2k8dpf68sx" path="res://addons/flockbay_rooms/godotsteam/Composant.glb" id="5_dolsu"]
+[ext_resource type="FontFile" uid="uid://c2hbkx4hht4lx" path="res://stage_generated/figtree.woff2" id="6_dlksc"]
+[ext_resource type="Script" uid="uid://df0esrxqwkpst" path="res://pause_menu.gd" id="6_v0s1l"]
+[ext_resource type="Texture2D" uid="uid://b8580ccqxdlmy" path="res://addons/flockbay_rooms/godotsteam/دکمه سبز ادامه بازی.png" id="7_hcwhg"]
+[ext_resource type="Texture2D" uid="uid://bmrxik4g2d8pi" path="res://addons/flockbay_rooms/godotsteam/دکمه خروج به منوی اصلی.png" id="9_5qkn8"]
+[ext_resource type="Texture2D" uid="uid://dukdpvwe0a7q6" path="res://addons/flockbay_rooms/godotsteam/دکمه تنظیمات بازی براق.png" id="10_xucoo"]
+[ext_resource type="Texture2D" uid="uid://dkragyi52a0u1" path="res://addons/flockbay_rooms/godotsteam/دکمه براق شروع دوباره.png" id="11_ktlje"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_world"]
 sky_top_color = Color(0.12, 0.25, 0.37, 1)
@@ -80,3 +86,118 @@ script = ExtResource("4_5p1lm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=953914453]
 shape = SubResource("BoxShape3D_r1udf")
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=578608445]
+process_mode = 3
+visible = false
+script = ExtResource("6_v0s1l")
+
+[node name="Background" type="ColorRect" parent="PauseMenu" unique_id=1722492822]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0, 0, 18.892157, 0.7294118)
+
+[node name="CenterContainer" type="CenterContainer" parent="PauseMenu/Background" unique_id=1228846937]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -330.0
+offset_top = -474.0
+offset_right = -330.0
+offset_bottom = -474.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Buttons" type="VBoxContainer" parent="PauseMenu/Background/CenterContainer" unique_id=1885715844]
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=1456398465]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_colors/font_color = Color(0.99215686, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+theme_override_fonts/font = ExtResource("6_dlksc")
+theme_override_font_sizes/font_size = 16
+
+[node name="ButtonHolde" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=1867497275]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/ButtonHolde" unique_id=315981774]
+layout_mode = 0
+offset_left = 214.0
+offset_top = 206.0
+offset_right = 451.0
+offset_bottom = 327.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("7_hcwhg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="MainMenuHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=1918404167]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/MainMenuHolder" unique_id=1653483933]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 593.0
+offset_right = 561.0
+offset_bottom = 786.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("9_5qkn8")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="SettingsHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=1339798475]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/SettingsHolder" unique_id=1782552588]
+layout_mode = 0
+offset_left = 201.0
+offset_top = 467.0
+offset_right = 511.0
+offset_bottom = 588.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("10_xucoo")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="RestartHolder" type="Control" parent="PauseMenu/Background/CenterContainer/Buttons" unique_id=316549288]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 71.65
+
+[node name="TextureButton" type="TextureButton" parent="PauseMenu/Background/CenterContainer/Buttons/RestartHolder" unique_id=544550953]
+layout_mode = 0
+offset_left = 214.0
+offset_top = 322.0
+offset_right = 470.0
+offset_bottom = 443.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+texture_normal = ExtResource("11_ktlje")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/ButtonHolde/TextureButton" to="PauseMenu" method="_on_texture_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/MainMenuHolder/TextureButton" to="PauseMenu" method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/SettingsHolder/TextureButton" to="PauseMenu" method="_on_settings_button_pressed"]
+[connection signal="pressed" from="PauseMenu/Background/CenterContainer/Buttons/RestartHolder/TextureButton" to="PauseMenu" method="_on_restart_button_pressed"]

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dujc7s7qsw762"]
+
+[ext_resource type="Script" uid="uid://bfm1chuc6mofb" path="res://multiplayermenu.gd" id="1_bhw8s"]
+[ext_resource type="FontFile" uid="uid://c2hbkx4hht4lx" path="res://stage_generated/figtree.woff2" id="1_huwya"]
+
+[node name="MultiplayerMenu" type="Control" unique_id=897746233]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bhw8s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=336379132]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="CreateRoomButton" type="Button" parent="." unique_id=598655510]
+layout_mode = 0
+offset_right = 393.0
+offset_bottom = 169.0
+theme_override_colors/font_color = Color(0, 0, 0.8745098, 1)
+theme_override_colors/font_pressed_color = Color(0.012617188, 0.012617188, 0.012617188, 0.9843137)
+theme_override_colors/font_hover_pressed_color = Color(0.35686275, 1, 0, 1)
+theme_override_fonts/font = ExtResource("1_huwya")
+theme_override_font_sizes/font_size = 70
+text = "ساخت گروه"
+
+[node name="JoinButton" type="Button" parent="." unique_id=705067581]
+layout_mode = 0
+offset_left = 901.0
+offset_top = 11.0
+offset_right = 1274.0
+offset_bottom = 175.0
+theme_override_colors/font_color = Color(1, 0, 0.19215687, 1)
+theme_override_colors/font_pressed_color = Color(0.012617188, 0.012617188, 0.012617188, 0.9843137)
+theme_override_colors/font_hover_pressed_color = Color(0.35686275, 1, 0, 1)
+theme_override_fonts/font = ExtResource("1_huwya")
+theme_override_font_sizes/font_size = 70
+text = "ورود به یازی"
+
+[connection signal="pressed" from="CreateRoomButton" to="." method="_on_create_room_button_pressed"]
+[connection signal="pressed" from="JoinButton" to="." method="_on_join_button_pressed"]

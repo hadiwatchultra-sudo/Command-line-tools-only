@@ -35,6 +35,7 @@ StagePreviewSurface="*res://stage_generated/flockbay_preview_surface.tscn"
 FlockbayRooms="*res://addons/flockbay_rooms/flockbay_rooms.gd"
 FlockbayThumbnail="*res://addons/flockbay_rooms/flockbay_thumbnail.gd"
 Global="*uid://c030l41y8bhbe"
+MultiplayerManager="*uid://bowhmw0emwxj6"
 
 [debug]
 

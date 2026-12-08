@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dy62apusxwgc2"]
+
+[ext_resource type="Script" uid="uid://wucprcsbpovo" path="res://joinroommenu.gd" id="1_s60w7"]
+
+[node name="JoinRoomMenu" type="Control" unique_id=454968786]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s60w7")
+
+[node name="RoomList" type="ItemList" parent="." unique_id=363861448]
+layout_mode = 0
+offset_right = 68.5
+offset_bottom = 31.0
+
+[connection signal="item_activated" from="RoomList" to="." method="_on_room_list_item_activated"]

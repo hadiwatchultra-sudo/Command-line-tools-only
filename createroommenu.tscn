@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://d3abdb0uf6mrp"]
+
+[ext_resource type="Script" uid="uid://b8unjmvoa0fpa" path="res://createroommenu.gd" id="1_a1mrs"]
+
+[node name="CreateRoomMenu" type="Control" unique_id=1146245361]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a1mrs")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1939617481]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="Label" type="Label" parent="." unique_id=415053547]
+layout_mode = 0
+offset_left = 431.0
+offset_top = 144.0
+offset_right = 712.0
+offset_bottom = 257.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 34
+text = "اسم گروه رو وارد کن"
+
+[node name="RoomNameInput" type="LineEdit" parent="." unique_id=254046562]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 263.0
+offset_right = 829.0
+offset_bottom = 365.0
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_colors/selection_color = Color(0.8235294, 0, 0, 1)
+theme_override_font_sizes/font_size = 29
+placeholder_text = "اسم گروه رو وارد کن"
+
+[node name="CreateButton" type="Button" parent="." unique_id=1651991315]
+layout_mode = 0
+offset_left = 197.0
+offset_top = 510.0
+offset_right = 923.0
+offset_bottom = 716.0
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.0093103545, 0.0093103545, 0.0093103545, 1)
+theme_override_font_sizes/font_size = 50
+text = "ساخت گروه"
+
+[connection signal="pressed" from="CreateButton" to="." method="_on_create_button_pressed"]

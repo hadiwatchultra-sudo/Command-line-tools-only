@@ -101,19 +101,21 @@ func _process(_delta: float) -> void:
 	_update_hud()
 
 
+
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and not event.echo and (event.keycode == KEY_ESCAPE or event.keycode == KEY_BACK):
-		if _start_menu != null and _start_menu.visible:
-			if _has_started:
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_ESCAPE or event.keycode == KEY_BACK:
+			if _pause_menu != null and _pause_menu.visible:
+				_resume_game()
+			elif _has_started:
 				_show_pause_menu()
-		elif _pause_menu != null and _pause_menu.visible:
-			_resume_game()
-		else:
-			_show_pause_menu()
-		get_viewport().set_input_as_handled()
+
+			get_viewport().set_input_as_handled()
+
 	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		if _has_started and not _menu_is_open() and not _world_ui_is_open():
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
 
 
 func _initialize() -> void:
@@ -724,12 +726,9 @@ func _show_pause_menu() -> void:
 func _resume_game() -> void:
 	if not _has_started:
 		return
-	_start_menu.visible = false
-	_pause_menu.visible = false
-	input_blocked = false
-	get_tree().paused = false
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if _mobile_controls != null and bool(_mobile_controls.call("is_available")) else Input.MOUSE_MODE_CAPTURED
-	_set_world_ui_visible(true)
+
+
+
 
 
 func _apply_generation_settings() -> void:

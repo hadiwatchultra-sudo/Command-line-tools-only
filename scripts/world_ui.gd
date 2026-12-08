@@ -21,7 +21,6 @@ func _ready() -> void:
 	_generator.generation_progress.connect(_on_generation_progress)
 	if _generator.generate_on_ready:
 		_loading_screen.visible = true
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	_update_status({
 		"seed": _generator.world_seed,
 		"chunks": _generator.chunk_count * _generator.chunk_count,
